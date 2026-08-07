@@ -128,10 +128,10 @@
                 <article class="blog-list-item active p-3" wire:click="cambiar({{ $key }})">
                     <span class="blog-item-meta d-block text-orange small mb-1">{{ $post->tipo }}</span>
                     <h4 class="blog-item-title m-0">{{ $post->titulo }}</h4>
-                    <div class="d-flex justify-content-between align-items-center mt-2">
-                        {{-- <span class="text-gray extra-small">5 min read</span> --}}
+                    {{-- <div class="d-flex justify-content-between align-items-center mt-2">
+                        <span class="text-gray extra-small">5 min read</span>
                         <span class="item-arrow">&rarr;</span>
-                    </div>
+                    </div> --}}
                 </article>
                 @endforEach
 
