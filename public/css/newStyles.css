@@ -1,3 +1,21 @@
+.mt-c {
+    margin-top: 3rem;
+}
+
+.mt-c5 {
+    margin-top: 1.5rem;
+}
+
+@media (min-width: 992px) {
+    .mt-c {
+        margin-top: 4rem;
+    }
+
+    .mt-c5 {
+        margin-top: 5rem;
+    }
+}
+
 .hero-main-title-universal {
     font-weight: 900;
     letter-spacing: -0.05em;
@@ -935,16 +953,70 @@
 }
 
 /* -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-..-.-.-.-.-.-.-. ESTILOS CASOS EXITO-.-.-.-.-.-..-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-. */
+.cases-hero-section {
+    min-height: 90vh; /* O 100vh según prefieras */
+    width: 100%;
+    background: url("../images/casos/backcasos.png") center center / cover
+        no-repeat;
+    background-color: #000000; /* Fallback */
+}
 
-/* Utilidades de Ancho */
-.max-w-7xl {
+/* TIPOGRAFÍA SUPERIOR */
+.hero-category-tag {
+    letter-spacing: 0.25em;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* TÍTULO PRINCIPAL */
+.main-hero-title {
+    font-size: clamp(2.8rem, 7.5vw, 6.5rem);
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    font-weight: 900;
+}
+
+/* EFECTO MOTION BLUR PARA "DON'T DO" */
+.blurred-text {
+    position: relative;
+    /* Blur horizontal emulando movimiento en velocidad */
+    filter: blur(4px);
+    opacity: 0.9;
+    transform: scaleX(1.03); /* Ligero estiramiento horizontal */
+    transition: filter 0.5s ease;
+}
+
+/* Si quieres que al pasar el mouse sobre la frase se des-borre levemente */
+.main-hero-title:hover .blurred-text {
+    filter: blur(1px);
+}
+
+/* TEXTOS SECUNDARIOS LATERALES */
+.side-caption {
+    font-size: clamp(0.65rem, 0.8vw, 0.75rem);
+    line-height: 1.4;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.75);
+    text-transform: uppercase;
+}
+
+/* MEDIA QUERIES PARA MOBILE */
+@media (max-width: 767.98px) {
+    .main-hero-title {
+        margin-bottom: 1.5rem !important;
+    }
+    .side-caption {
+        font-size: 0.7rem;
+    }
+}
+
+/* .max-w-7xl {
     max-width: 1200px;
 }
 .max-w-xl {
     max-width: 580px;
 }
 
-/* Título de Sección */
 .casos-title {
     font-size: clamp(2rem, 4vw, 3.2rem);
     letter-spacing: -0.02em;
@@ -955,12 +1027,12 @@
     font-size: 0.92rem;
     line-height: 1.6;
     color: #aaaaaa;
-}
+} */
 
-/* TARJETAS BLANCAS DE LOGOS */
+/* .-.-.-.-.--.-.-.-.-.-.-.-.. */
 .brand-card {
     background-color: #ffffff;
-    border-radius: 20px; /* Bordes redondeados como Figma */
+    border-radius: 20px;
     height: 140px;
     display: flex;
     align-items: center;
@@ -975,7 +1047,6 @@
     box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15);
 }
 
-/* EFECTO ESCALA DE GRISES A COLOR */
 .brand-logo {
     max-width: 85%;
     max-height: 70px;
@@ -983,18 +1054,15 @@
     height: auto;
     object-fit: contain;
 
-    /* 1. Por defecto en Escala de Grises y opacidad levemente suavizada */
     filter: grayscale(100%) opacity(0.85);
     transition: filter 0.35s ease, transform 0.35s ease;
 }
 
-/* 2. Al pasar el cursor regresa a Color Original y opacidad 100% */
 .brand-card:hover .brand-logo {
     filter: grayscale(0%) opacity(1);
     transform: scale(1.05); /* Efecto sutil de zoom */
 }
 
-/* SECCIÓN INFERIOR: SERVICIOS Y CATEGORÍAS */
 .arrow-icon {
     font-size: 1.2rem;
     line-height: 1;
@@ -1149,4 +1217,267 @@
     color: #777;
     margin-top: 8px;
     display: block;
+}
+
+/* .--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-. */
+/* .max-w-7xl {
+    max-width: 1200px;
+}
+.text-orange {
+    color: #ff4a00 !important;
+}
+.text-gray {
+    color: #aaaaaa !important;
+}
+.extra-small {
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+.case-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.case-subtitle {
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    color: #ffffff;
+}
+
+.case-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.case-media-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #1a1a1a;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.case-media-content {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.btn-discover {
+    transition: opacity 0.3s ease;
+}
+
+.discover-icon {
+    width: 44px;
+    height: 44px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-discover:hover .discover-icon {
+    background-color: #ffffff;
+    color: #000000;
+    transform: translateX(5px);
+}
+
+.btn-discover:hover .discover-text {
+    color: #ffffff !important;
+}
+
+@media (max-width: 767.98px) {
+    .discover-action-wrap {
+        margin-bottom: 2rem;
+    }
+}
+
+ */
+
+/* Estilos Base y Utilidades */
+.max-w-7xl {
+    max-width: 1200px;
+}
+.text-orange {
+    color: #ff4a00 !important;
+}
+.text-gray {
+    color: #aaaaaa !important;
+}
+.extra-small {
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+/* Tipografía */
+.case-title {
+    font-weight: 650;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.case-subtitle {
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    color: #ffffff;
+}
+
+.case-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Contenedores de Media (Imagen / Video) */
+.case-media-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 20px;
+    overflow: hidden;
+    /* background-color: #d9d9d9;  */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.case-media-content {
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
+    object-fit: fill !important;
+    display: block;
+}
+
+/* Placeholder temporal gris */
+.case-media-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: #d0d0d0;
+    color: #333333;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Botón Descubrir Proyecto */
+.btn-discover {
+    transition: opacity 0.3s ease;
+}
+
+.discover-icon {
+    width: 44px;
+    height: 44px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-discover:hover .discover-icon {
+    background-color: #ffffff;
+    color: #000000;
+    transform: translateX(5px);
+}
+
+.btn-discover:hover .discover-text {
+    color: #ffffff !important;
+}
+
+/* Ajuste Responsivo Móvil */
+@media (max-width: 767.98px) {
+    .discover-action-wrap {
+        margin-bottom: 2rem;
+    }
+}
+
+/* -------------------------------------------------------------- */
+/* --------------------DETALLE DE CASOS DE EXITO -----------------*/
+/* Utilidades de Tamaño y Color */
+.max-w-7xl {
+    max-width: 1240px;
+}
+.text-orange {
+    color: #ff4a00 !important;
+}
+.text-gray {
+    color: #aaaaaa !important;
+}
+.extra-small {
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+}
+
+/* NAV SUPERIOR */
+.case-detail-nav {
+    position: relative;
+    z-index: 10;
+}
+
+/* 1. HERO DE IMAGEN PRINCIPAL (BANNER SUPERIOR) */
+.case-hero-image-wrapper {
+    width: 100%;
+    aspect-ratio: 21 / 9; /* Proporción panorámica estilo cine */
+    max-height: 520px;
+    overflow: hidden;
+    background-color: #1a1a1a;
+}
+
+.case-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px; /* Ligera curvatura o 0px según preferencia */
+}
+
+/* 2. BADGE CON BORDE (TAG PILL) */
+.tag-pill {
+    display: inline-block;
+    padding: 0.4rem 1.2rem;
+    border: 1px solid #ff4a00;
+    border-radius: 50px; /* Forma de píldora redondeada */
+    background-color: transparent;
+}
+
+/* 3. TIPOGRAFÍAS DE TEXTO */
+.case-detail-title {
+    font-size: clamp(3rem, 6vw, 4.8rem);
+    letter-spacing: -0.03em;
+    line-height: 0.9;
+    color: #ffffff;
+}
+
+.case-detail-subtitle {
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    color: #ffffff;
+}
+
+.case-text-short,
+.case-text-long {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: #b0b0b0;
+}
+
+/* 4. TARJETÓN DE VIDEO (BORDES MUY REDONDEADOS COMO FIGMA) */
+.case-video-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 32px; /* Esquinas muy suaves como la maqueta */
+    overflow: hidden;
+    background-color: #1a1a1a;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.case-video-content {
+    width: 100%;
+    height: 100%;
+    /* object-fit: fill; */
+    object-fit: cover;
+    display: block;
+}
+
+/* AJUSTES RESPONSIVOS */
+@media (max-width: 767.98px) {
+    .case-hero-image-wrapper {
+        aspect-ratio: 16 / 9;
+    }
+    .case-video-wrapper {
+        border-radius: 18px; /* Menos curvatura en celulares */
+    }
 }

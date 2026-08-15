@@ -50,8 +50,8 @@ class Controller extends BaseController
 
     // casos de exito
     public function clienteseleven(){
-        return view('home.casosexito');
-        // return view('home.clientes');
+        // return view('home.casosexito');
+        return view('home.clientes');
 
     }
 
