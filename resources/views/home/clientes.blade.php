@@ -499,7 +499,7 @@
                         </div>
 
                         <div class="discover-action-wrap">
-                            <a href="#" class="btn-discover d-inline-flex align-items-center text-white text-decoration-none font-mono">
+                            <a href="{{ route('cliente-eleven', 'disney') }}" class="btn-discover d-inline-flex align-items-center text-white text-decoration-none font-mono">
                                 <span class="discover-icon rounded-circle border border-white d-flex align-items-center justify-content-center me-3">
                                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                         <line x1="5" y1="12" x2="19" y2="12"></line>
