@@ -226,10 +226,10 @@ window.addEventListener("unload", cleanup);
 
                 <p class="case-text-body text-gray mb-4">
                     Los resultados reflejan el impacto de un trabajo sostenido. Entre 2023 y
-                    2025, Instagram duplicó su comunidad al crecer de 11,477 a 25,594
-                    seguidores (+123%), mientras que TikTok pasó de ser un canal emergente
+                    2025, Instagram duplicó su comunidad al crecer de <strong>11,477 a 25,594
+                    seguidores (+123%)</strong>, mientras que TikTok pasó de ser un canal emergente
                     a convertirse en uno de los principales motores de descubrimiento,
-                    alcanzando 30,073 seguidores, 2.26 millones de reproducciones y un
+                    alcanzando <strong>30,073 seguidores, 2.26 millones de reproducciones</strong> y un
                     crecimiento de 162% durante 2025. En el mismo periodo, la estrategia
                     permitió fortalecer el desempeño general de la marca con incrementos
                     en alcance, interacción y reconocimiento en las plataformas con mayor
