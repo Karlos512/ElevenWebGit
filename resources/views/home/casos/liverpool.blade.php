@@ -204,11 +204,16 @@ window.addEventListener("unload", cleanup);
                 </div>
 
                 <p class="case-text-short text-gray">
-                   Los mejores programas de lealtad no se distinguen por la cantidad de beneficios que ofrecen, sino por la facilidad con la que las personas comprenden el valor de formar parte de ellos.
+                    Los mejores programas de lealtad no se distinguen por la cantidad de<br>
+                    beneficios que ofrecen, sino por la facilidad con la que las personas<br>
+                    comprenden el valor de formar parte de ellos.
                 </p>
 
                 <p class="case-text-short text-gray">
-                    Con el lanzamiento de Cliente Consentido, Liverpool buscaba presentar una propuesta de beneficios personalizada mediante una comunicacion capaz de simpliticar un programa complejo y nacerlo relevante para millones de clientes.
+                    Con el lanzamiento de Cliente Consentido, Liverpool buscaba presentar<br> 
+                    una propuesta de beneficios personalizada mediante una<br> 
+                    comunicación capaz de simplificar un programa complejo y hacerlo<br> 
+                    relevante para millones de clientes.
                 </p>
             </div>
 
@@ -218,11 +223,20 @@ window.addEventListener("unload", cleanup);
                     <div class="d-none d-md-block" style="height: 220px;"></div>
 
                     <p class="case-text-body text-gray mb-4">
-                        A partir de este reto, diseñamos la estrategia creativa de lanzamiento y construimos un sistema de comunicación basado en piezas audiovisuales y motion design, concebidas para simplificar la experiencia del programa sin perder profundidad. Cada contenido fue disenado para acompanar al usuario en el descubrimiento de los beneficios, resolver dudas de forma visual y convertir información compleja en mensajes claros, útiles y memorables.
+                        A partir de este reto, diseñamos la estrategia creativa de lanzamiento y<br> 
+                        construimos un sistema de comunicación basado en piezas<br> 
+                        audiovisuales y motion design, concebidas para simplificar la<br> 
+                        experiencia del programa sin perder profundidad. Cada contenido fue<br> 
+                        diseñado para acompañar al usuario en el descubrimiento de los<br> 
+                        beneficios, resolver dudas de forma visual y convertir información<br> 
+                        compleja en mensajes claros, útiles y memorables.
                     </p>
 
                     <p class="case-text-body text-gray">
-                        La campana convirtio un programa de lealtaa robusto en una experiencia de comunicación clara, accesible y consistente, fortaleciendo el vínculo entre Liverpool y sus clientes desde el primer punto de contacto.
+                        La campaña convirtió un programa de lealtad robusto en una<br> 
+                        experiencia de comunicación clara, accesible y consistente,<br> 
+                        fortaleciendo el vínculo entre Liverpool y sus clientes desde el primer<br> 
+                        punto de contacto.
                     </p>
 
                 </div>
