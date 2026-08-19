@@ -4,7 +4,7 @@
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 1. HERO DE IMAGEN PRINCIPAL -->
+    <!-- 1. HERO DE IMAGEN PRINCIPAL 
     {{-- <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
         <img src="ruta/a/hero-disney-soy-tu-fan.jpg" alt="Disney - Soy Tu Fan" class="case-hero-img" loading="eager">
     </div> --}}
@@ -27,54 +27,64 @@
         </div>
 
     </div>
-    {{-- --------------------------------- --}}
+    {{-- --------------------------------- --}}-->
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
         <!-- 2. BLOQUE DE ENCABEZADO Y TEXTOS -->
-        <div class="row my-5">
+            <div class="row my-5">
 
-            <!-- Columna Izquierda: Títulos y Primeros Textos -->
-            <div class="col-12 col-md-6 pe-md-4 mb-4 mb-md-0">
-                <div class="mb-4">
-                    <span class="tag-pill font-mono extra-small text-orange">
-                        TAG_ Brand Strategy & Creative Platforms
-                    </span>
+                <!-- Columna Izquierda -->
+                <div class="col-12 col-md-6 pe-md-5 mb-4 mb-md-0">
+
+                    <div class="mb-4">
+                        <span class="tag-pill font-mono extra-small text-orange">
+                            TAG_ Brand Strategy & Creative Platforms
+                        </span>
+                    </div>
+
+                    <h1 class="case-detail-title text-uppercase fw-black mb-2">
+                        DISNEY
+                    </h1>
+
+                    <h3 class="case-detail-subtitle fw-bold mb-3">
+                        Soy Tu Fan
+                    </h3>
+
+                    <div class="case-tags font-mono text-orange mb-4 extra-small">
+                        Creative Campaign · Photography · Key Visual · Social Content
+                    </div>
+
+                    <!-- ESTE ES EL PUNTO DE ALINEACIÓN -->
+                    <p class="case-text-body text-gray mb-4">
+                        Existen historias que no necesitan volver a presentarse; necesitan reencontrarse con la audiencia que las convirtió en un fenómeno. El regreso de Soy Tu Fan representaba mucho más que el estreno de una película. Era el reencuentro con una generación que había construido un vínculo emocional con sus personajes durante más de una década. El reto consistía en preservar esa conexión mientras se presentaba la historia a una nueva audiencia.
+                    </p>
+
+                    <p class="case-text-body text-gray">
+                        En Eleven desarrollamos la estrategia visual que acompañó el lanzamiento del proyecto, construyendo un sistema creativo capaz de vivir en distintos puntos de contacto. Desde el shooting con el elenco hasta el desarrollo del póster oficial, los character banners y contenidos para redes sociales, cada pieza fue concebida para formar parte de una misma narrativa visual.
+                    </p>
+
                 </div>
 
-                <h1 class="case-detail-title text-uppercase fw-black mb-2">
-                    DISNEY
-                </h1>
+                <!-- Columna Derecha -->
+                <div class="col-12 col-md-6 ps-md-5">
 
-                <h3 class="case-detail-subtitle fw-bold mb-3">
-                    Soy Tu Fan
-                </h3>
+                    <div class="d-none d-md-block" style="height: 220px;"></div>
 
-                <div class="case-tags font-mono text-orange mb-4 extra-small">
-                    Creative Campaign · Photography · Key Visual · Social Content
+                    <p class="case-text-body text-gray mb-4">
+                        La campaña buscó equilibrar el valor emocional de una historia que ya formaba parte de la cultura popular con una propuesta gráfica contemporánea, capaz de conectar tanto con quienes esperaban su regreso como con quienes la descubrirían por primera vez. Más que adaptar piezas a distintos formatos, construimos una identidad consistente que acompañó cada momento del lanzamiento.
+                    </p>
+
+                    <p class="case-text-body text-gray">
+                        El resultado fue una campaña que transformó un estreno en un reencuentro emocional, demostrando cómo una identidad visual sólida puede convertirse en parte fundamental de la conversación que acompaña el regreso de una franquicia.
+                    </p>
+
                 </div>
 
-                <p class="case-text-body text-gray mb-4">
-                    Existen historias que no necesitan volver a presentarse; necesitan reencontrarse con la audiencia que las convirtió en un fenómeno. El regreso de Soy Tu Fan representaba mucho más que el estreno de una película. Era el reencuentro con una generación que había construido un vínculo emocional con sus personajes durante más de una década. El reto consistía en preservar esa conexión mientras se presentaba la historia a una nueva audiencia.
-                </p>
 
-                <p class="case-text-body text-gray">
-                    En Eleven desarrollamos la estrategia visual que acompañó el lanzamiento del proyecto, construyendo un sistema creativo capaz de vivir en distintos puntos de contacto. Desde el shooting con el elenco hasta el desarrollo del póster oficial, los character banners y contenidos para redes sociales, cada pieza fue concebida para formar parte de una misma narrativa visual.
-                </p>
             </div>
 
-            <!-- Columna Derecha: Textos Secundarios -->
-            <div class="col-12 col-md-6 ps-md-4 pt-md-5 mt-md-3">
-                <p class="case-text-body text-gray mb-4">
-                    La campaña buscó equilibrar el valor emocional de una historia que ya formaba parte de la cultura popular con una propuesta gráfica contemporánea, capaz de conectar tanto con quienes esperaban su regreso como con quienes la descubrirían por primera vez. Más que adaptar piezas a distintos formatos, construimos una identidad consistente que acompañó cada momento del lanzamiento.
-                </p>
 
-                <p class="case-text-body text-gray">
-                    El resultado fue una campaña que transformó un estreno en un reencuentro emocional, demostrando cómo una identidad visual sólida puede convertirse en parte fundamental de la conversación que acompaña el regreso de una franquicia.
-                </p>
-            </div>
-
-        </div>
 
         <!-- 3. IMAGEN PRINCIPAL EN TARJETÓN REDONDEADO -->
         <div class="case-card-wrapper my-5">

@@ -171,10 +171,10 @@ window.addEventListener("unload", cleanup);
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) -->
+    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) 
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
         <img src="ruta/a/tu/imagen-hero-ekco.jpg" alt="EKCO Caso de Éxito" class="case-hero-img">
-    </div>
+    </div>-->
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
@@ -213,14 +213,15 @@ window.addEventListener("unload", cleanup);
             </div>
 
             <!-- Columna Derecha: Texto Descriptivo Extenso -->
-            <div class="col-12 col-md-7 ps-md-5 pt-2">
-                <p class="case-text-long text-gray mb-4">
-                    En Eleven desarrollamos la plataforma creativa integral de la celebración, desde la estrategia y el concepto rector "90 Años Haciendo EKCO" hasta la producción del comercial oficial y un ecosistema de contenidos para social media y materiales de comunicación. Cada pieza fue diseñada para extender la campaña en distintos formatos, manteniendo una identidad visual y narrativa coherente durante toda la celebración.
-                </p>
+             <div class="col-12 col-md-6 ps-md-5">
+                <div class="d-none d-md-block" style="height: 220px;"></div>
+                    <p class="case-text-long text-gray mb-4">
+                        En Eleven desarrollamos la plataforma creativa integral de la celebración, desde la estrategia y el concepto rector "90 Años Haciendo EKCO" hasta la producción del comercial oficial y un ecosistema de contenidos para social media y materiales de comunicación. Cada pieza fue diseñada para extender la campaña en distintos formatos, manteniendo una identidad visual y narrativa coherente durante toda la celebración.
+                    </p>
 
-                <p class="case-text-long text-gray">
-                    La campaña convirtió el aniversario de EKCO en una plataforma de comunicación capaz de proyectar el legado de la marca hacia nuevas generaciones mediante una narrativa contemporánea y consistente.
-                </p>
+                    <p class="case-text-long text-gray">
+                        La campaña convirtió el aniversario de EKCO en una plataforma de comunicación capaz de proyectar el legado de la marca hacia nuevas generaciones mediante una narrativa contemporánea y consistente.
+                    </p>
             </div>
 
         </div>

@@ -77,6 +77,8 @@ class Controller extends BaseController
             return view('home.casos.ecko');
         }elseif ($cliente == 'liverpool') {
             return view('home.casos.liverpool');
+        }elseif ($cliente == 'pepsi_legacy'){
+            return view('home.casos.pepsi120');
         }elseif ($cliente == 'disney') {
             return view('home.casos.disney');
         }elseif ($cliente == 'rdo') {
