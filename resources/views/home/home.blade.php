@@ -62,7 +62,7 @@
 
             <!-- Columna Derecha -->
             <div class="col-md-5">
-                <p class="about-text text-muted-custom">
+                <p class="about-text text-muted-custom" style="color: #FF4A00 !important;">
                     El mundo no necesita más anuncios. <br>
                     Necesita más momentos memorables. <br>
                     Eso buscamos crear.
@@ -143,37 +143,13 @@
 
             <div class="col-6 col-sm-4 col-md-3">
                 <div class="brand-card">
-                    <img src="{{ asset('images/casos/logos/aurrera.png') }}" alt="Bodega Aurrera" class="brand-logo">
+                    <img src="{{ asset('images/casos/logos/aurrera.png') }}" alt="Aurrera" class="brand-logo">
                 </div>
             </div>
 
             <div class="col-6 col-sm-4 col-md-3">
                 <div class="brand-card">
-                    <img src="{{ asset('images/casos/logos/disney.png') }}" alt="Disney" class="brand-logo">
-                </div>
-            </div>
-
-            <div class="col-6 col-sm-4 col-md-3">
-                <div class="brand-card">
-                    <img src="{{ asset('images/casos/logos/deca.png') }}" alt="Decathlon" class="brand-logo">
-                </div>
-            </div>
-
-            <div class="col-6 col-sm-4 col-md-3">
-                <div class="brand-card">
-                    <img src="{{ asset('images/casos/logos/prime.png') }}" alt="Prime Video" class="brand-logo">
-                </div>
-            </div>
-
-            <div class="col-6 col-sm-4 col-md-3">
-                <div class="brand-card">
-                    <img src="{{ asset('images/casos/logos/hbo.png') }}" alt="HBO" class="brand-logo">
-                </div>
-            </div>
-
-            <div class="col-6 col-sm-4 col-md-3">
-                <div class="brand-card">
-                    <img src="{{ asset('images/casos/logos/netflix.png') }}" alt="Netflix" class="brand-logo">
+                    <img src="{{ asset('images/casos/logos/btfmedia.png') }}" alt="BTFMEDIA" class="brand-logo">
                 </div>
             </div>
 
@@ -189,9 +165,9 @@
                         <h4 class="service-title">BRAND STRATEGY & CREATIVE PLATFORMS</h4>
                     </div>
                     <ul class="service-list font-mono">
-                        <li>EKCO — COMUNICACIÓN DE CAMPAÑA 100 AÑOS</li>
-                        <li>LIVERPOOL — CLIENTE CONSENTIDO</li>
-                        <li>PEPSI — LEGACY 120 AÑOS</li>
+                        <li style="color: #FF4A00 !important;">EKCO — COMUNICACIÓN DE CAMPAÑA 100 AÑOS</li>
+                        <li style="color: #FF4A00 !important;">LIVERPOOL — CLIENTE CONSENTIDO</li>
+                        <li style="color: #FF4A00 !important;">PEPSI — LEGACY 120 AÑOS</li>
                     </ul>
                 </div>
 
@@ -201,8 +177,8 @@
                         <h4 class="service-title">ENTERTAINMENT & CAMPAIGN ARTS</h4>
                     </div>
                     <ul class="service-list font-mono">
-                        <li>DISNEY — SOY TU FAN</li>
-                        <li>CAMPAIGN ARTS (DISNEY · NETFLIX · PRIME VIDEO · HBO)</li>
+                        <li style="color: #FF4A00 !important;">DISNEY — SOY TU FAN</li>
+                        <li style="color: #FF4A00 !important;">CAMPAIGN ARTS (DISNEY · NETFLIX · PRIME VIDEO · HBO)</li>
                     </ul>
                 </div>
             </div>
@@ -215,10 +191,10 @@
                         <h4 class="service-title">SOCIAL MEDIA & BRAND CONTENT</h4>
                     </div>
                     <ul class="service-list font-mono">
-                        <li>DR. BECKMANN</li>
-                        <li>RICITOS DE ORO</li>
-                        <li>SAN PABLO NATURAL</li>
-                        <li>LABORATORIO ACCESO SALUD</li>
+                        <li style="color: #FF4A00 !important;">DR. BECKMANN</li>
+                        <li style="color: #FF4A00 !important;">RICITOS DE ORO</li>
+                        <li style="color: #FF4A00 !important;">SAN PABLO NATURAL</li>
+                        <li style="color: #FF4A00 !important;">LABORATORIO ACCESO SALUD</li>
                     </ul>
                 </div>
 
@@ -228,7 +204,7 @@
                         <h4 class="service-title">PREMIUM CONTENT & AUDIOVISUAL PRODUCTION</h4>
                     </div>
                     <ul class="service-list font-mono">
-                        <li>PEPSI BLACK</li>
+                        <li style="color: #FF4A00 !important;">PEPSI BLACK</li>
                     </ul>
                 </div>
             </div>
@@ -241,21 +217,12 @@
                         <h4 class="service-title">INFLUENCER MARKETING & COMMUNITY BUILDING</h4>
                     </div>
                     <ul class="service-list font-mono">
-                        <li>MARUCHAN — SOPART 2025</li>
-                        <li>MARUCHAN — ACADEMIA DEL ANTOJO</li>
-                        <li>BODEGA AURRERÁ — HOT SALE 2024</li>
+                        <li style="color: #FF4A00 !important;">MARUCHAN — SOPART 2025</li>
+                        <li style="color: #FF4A00 !important;">MARUCHAN — ACADEMIA DEL ANTOJO</li>
+                        <li style="color: #FF4A00 !important;">BODEGA AURRERÁ — HOT SALE 2024</li>
                     </ul>
                 </div>
 
-                <div class="service-group">
-                    <div class="d-flex align-items-start gap-2 mb-2">
-                        <span class="arrow-icon">&#x2198;&#xFE0E;</span>
-                        <h4 class="service-title">CREATIVE PRODUCTION & MEDIA ADAPTATION</h4>
-                    </div>
-                    <ul class="service-list font-mono">
-                        <li>DECATHLON</li>
-                    </ul>
-                </div>
             </div>
 
         </div>
