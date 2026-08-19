@@ -4,11 +4,6 @@
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 1. HERO DE IMAGEN PRINCIPAL
-    {{-- <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
-        <img src="ruta/a/hero-disney-soy-tu-fan.jpg" alt="Disney - Soy Tu Fan" class="case-hero-img" loading="eager">
-    </div> --}} -->
-
     {{-- --------------------------------- --}}
     <div class="hero-hud-wrapper position-relative w-100 overflow-hidden text-white">
 
