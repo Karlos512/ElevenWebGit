@@ -4,10 +4,10 @@
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 1. HERO DE IMAGEN PRINCIPAL 
+    <!-- 1. HERO DE IMAGEN PRINCIPAL
     {{-- <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
         <img src="ruta/a/hero-disney-soy-tu-fan.jpg" alt="Disney - Soy Tu Fan" class="case-hero-img" loading="eager">
-    </div> --}}
+    </div> --}} -->
 
     {{-- --------------------------------- --}}
     <div class="hero-hud-wrapper position-relative w-100 overflow-hidden text-white">
@@ -19,15 +19,15 @@
         <div class="container h-100 position-relative z-2 d-flex flex-column justify-content-center">
             <div class="hero-hud-content">
 
-                <h1 class="hero-hud-title text-uppercase fw-black mb-4">
+                {{-- <h1 class="hero-hud-title text-uppercase fw-black mb-4">
                     DISNEY
-                </h1>
+                </h1> --}}
 
             </div>
         </div>
 
     </div>
-    {{-- --------------------------------- --}}-->
+    {{-- --------------------------------- --}}
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
