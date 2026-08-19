@@ -25,7 +25,7 @@
                 </div>
 
                 <h1 class="case-detail-title text-uppercase fw-black mb-3">
-                    DR. BECKMAN
+                    DR. BECKMANN
                 </h1>
 
                 <h3 class="case-detail-subtitle fw-bold mb-3">
