@@ -171,7 +171,7 @@ window.addEventListener("unload", cleanup);
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) 
+    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS)
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
         <img src="ruta/a/tu/imagen-hero-ekco.jpg" alt="EKCO Caso de Éxito" class="case-hero-img">
     </div>-->
@@ -231,7 +231,7 @@ window.addEventListener("unload", cleanup);
 
         <!-- Banner -->
         <div class="case-card-wrapper my-5">
-            <img src="{{ asset('images/casos/visualización-3 3.png') }}" alt="Cliente Consentido" class="case-card-img" loading="lazy" decoding="async">
+            <img src="{{ asset('images/casos/visualiza3.png') }}" alt="Cliente Consentido" class="case-card-img" loading="lazy" decoding="async">
         </div>
 
         <!-- Bloque de 3 cards-->
@@ -270,7 +270,7 @@ window.addEventListener("unload", cleanup);
 
         </div>
 
-        
+
 
     </div>
 </div>
