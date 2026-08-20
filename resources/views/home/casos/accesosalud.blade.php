@@ -4,10 +4,10 @@
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) 
+    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) -->
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
-        <img src="ruta/a/tu/imagen-hero-ekco.jpg" alt="EKCO Caso de Éxito" class="case-hero-img">
-    </div>-->
+        <img src="{{ asset('images/casos/casos.png') }}" alt="PEPSI LEGACY Caso de Éxito" class="case-hero-img">
+    </div>
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 

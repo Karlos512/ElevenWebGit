@@ -171,10 +171,10 @@ window.addEventListener("unload", cleanup);
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) 
+    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) -->
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
-        <img src="ruta/a/tu/imagen-hero-ekco.jpg" alt="EKCO Caso de Éxito" class="case-hero-img">
-    </div>-->
+        <img src="{{ asset('images/casos/casos.png') }}" alt="PEPSI LEGACY Caso de Éxito" class="case-hero-img">
+    </div>
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
@@ -224,21 +224,21 @@ window.addEventListener("unload", cleanup);
 
                 <div class="d-none d-md-block" style="height: 230px;"></div>
 
-                <p class="case-text-body text-gray mb-4">
-                    Los resultados reflejan el impacto de un trabajo sostenido. Entre 2023 y
-                    2025, Instagram duplicó su comunidad al crecer de <strong>11,477 a 25,594
-                    seguidores (+123%)</strong>, mientras que TikTok pasó de ser un canal emergente
-                    a convertirse en uno de los principales motores de descubrimiento,
-                    alcanzando <strong>30,073 seguidores, 2.26 millones de reproducciones</strong> y un
-                    crecimiento de 162% durante 2025. En el mismo periodo, la estrategia
-                    permitió fortalecer el desempeño general de la marca con incrementos
-                    en alcance, interacción y reconocimiento en las plataformas con mayor
+                <p class="case-text-long text-gray mb-4">
+                    Los resultados reflejan el impacto de un trabajo sostenido. Entre 2023 y<br>
+                    2025, Instagram duplicó su comunidad al crecer de <strong>11,477 a 25,594<br>
+                    seguidores (+123%)</strong>, mientras que TikTok pasó de ser un canal emergente<br>
+                    a convertirse en uno de los principales motores de descubrimiento,<br>
+                    alcanzando <strong>30,073 seguidores, 2.26 millones de reproducciones</strong> y un<br>
+                    crecimiento de 162% durante 2025. En el mismo periodo, la estrategia<br>
+                    permitió fortalecer el desempeño general de la marca con incrementos<br>
+                    en alcance, interacción y reconocimiento en las plataformas con mayor<br>
                     potencial de crecimiento.
                 </p>
 
-                <p class="case-text-body text-gray">
-                    Más que gestionar canales digitales, construimos una estrategia de
-                    comunicación que ha evolucionado junto con la marca, fortaleciendo su
+                <p class="case-text-long text-gray">
+                    Más que gestionar canales digitales, construimos una estrategia de<br>
+                    comunicación que ha evolucionado junto con la marca, fortaleciendo su<br>
                     relevancia y la relación con su comunidad a lo largo del tiempo.
                 </p>
 

@@ -171,10 +171,10 @@ window.addEventListener("unload", cleanup);
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) 
+    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) -->
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
-        <img src="ruta/a/tu/imagen-hero-ekco.jpg" alt="EKCO Caso de Éxito" class="case-hero-img">
-    </div>-->
+        <img src="{{ asset('images/casos/casos.png') }}" alt="EKCO Caso de Éxito" class="case-hero-img">
+    </div>
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
@@ -203,18 +203,18 @@ window.addEventListener("unload", cleanup);
                     Brand Strategy · Creative Platform · TVC Production · Content Ecosystem
                 </div>
 
-                <p class="case-text-short text-gray">
+                <p class="case-text-long text-gray">
                     Pocas marcas tienen el privilegio de cumplir 90 años. Menos aún logran seguir siendo relevantes para nuevas generaciones sin perder aquello que las convirtió en un referente.
                 </p>
 
-                <p class="case-text-short text-gray">
+                <p class="case-text-long text-gray">
                     Con motivo de su aniversario, EKCO buscaba transformar nueve décadas de historia en una campaña capaz de proyectar el futuro de la marca, conectando con distintas audiencias a través de una comunicación contemporánea y consistente.
                 </p>
             </div>
 
             <!-- Columna Derecha: Texto Descriptivo Extenso -->
              <div class="col-12 col-md-6 ps-md-5">
-                <div class="d-none d-md-block" style="height: 220px;"></div>
+                <div class="d-none d-md-block" style="height: 247px;"></div>
                     <p class="case-text-long text-gray mb-4">
                         En Eleven desarrollamos la plataforma creativa integral de la celebración, desde la estrategia y el concepto rector "90 Años Haciendo EKCO" hasta la producción del comercial oficial y un ecosistema de contenidos para social media y materiales de comunicación. Cada pieza fue diseñada para extender la campaña en distintos formatos, manteniendo una identidad visual y narrativa coherente durante toda la celebración.
                     </p>

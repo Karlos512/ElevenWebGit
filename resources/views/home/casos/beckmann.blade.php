@@ -4,10 +4,10 @@
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS)
+    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) -->
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
-        <img src="ruta/a/tu/imagen-hero-ekco.jpg" alt="EKCO Caso de Éxito" class="case-hero-img">
-    </div>-->
+        <img src="{{ asset('images/casos/casos.png') }}" alt="PEPSI LEGACY Caso de Éxito" class="case-hero-img">
+    </div>
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
@@ -47,7 +47,7 @@
 
             <!-- Columna Derecha: Texto Descriptivo Extenso -->
              <div class="col-12 col-md-6 ps-md-5">
-                <div class="d-none d-md-block" style="height: 260px;"></div>
+                <div class="d-none d-md-block" style="height: 330px;"></div>
                     <p class="case-text-long text-gray mb-4">
                         A través de una estrategia editorial y una dirección creativa consistente, desarrollamos una presencia digital basada en contenido educativo, demostraciones de producto, tendencias y formatos de entretenimiento adaptados a cada plataforma. La evolución constante del contenido permitió fortalecer la identidad de la marca y responder al comportamiento de sus audiencias.
                     </p>

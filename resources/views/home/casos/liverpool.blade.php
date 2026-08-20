@@ -171,10 +171,10 @@ window.addEventListener("unload", cleanup);
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS)
+    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS)-->
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
-        <img src="ruta/a/tu/imagen-hero-ekco.jpg" alt="EKCO Caso de Éxito" class="case-hero-img">
-    </div>-->
+        <img src="{{ asset('images/casos/casos.png') }}" alt="Liverpool Caso de Éxito" class="case-hero-img">
+    </div>
 
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
@@ -203,16 +203,16 @@ window.addEventListener("unload", cleanup);
                     Campaign Strategy · Motion Design · Customer Experience
                 </div>
 
-                <p class="case-text-short text-gray">
-                    Los mejores programas de lealtad no se distinguen por la cantidad de<br>
-                    beneficios que ofrecen, sino por la facilidad con la que las personas<br>
+                <p class="case-text-body text-gray">
+                    Los mejores programas de lealtad no se distinguen por la cantidad de
+                    beneficios que ofrecen, sino por la facilidad con la que las personas
                     comprenden el valor de formar parte de ellos.
                 </p>
 
-                <p class="case-text-short text-gray">
-                    Con el lanzamiento de Cliente Consentido, Liverpool buscaba presentar<br> 
-                    una propuesta de beneficios personalizada mediante una<br> 
-                    comunicación capaz de simplificar un programa complejo y hacerlo<br> 
+                <p class="case-text-body text-gray">
+                    Con el lanzamiento de Cliente Consentido, Liverpool buscaba presentar
+                    una propuesta de beneficios personalizada mediante una
+                    comunicación capaz de simplificar un programa complejo y hacerlo
                     relevante para millones de clientes.
                 </p>
             </div>
@@ -220,7 +220,7 @@ window.addEventListener("unload", cleanup);
             <!-- Columna Derecha -->
                 <div class="col-12 col-md-6 ps-md-5">
 
-                    <div class="d-none d-md-block" style="height: 220px;"></div>
+                    <div class="d-none d-md-block" style="height: 230px;"></div>
 
                     <p class="case-text-body text-gray mb-4">
                         A partir de este reto, diseñamos la estrategia creativa de lanzamiento y<br> 
