@@ -103,6 +103,8 @@ class Controller extends BaseController
             return view('home.casos.maruchanacademia');
         }elseif ($cliente == 'accesosalud'){
             return view('home.casos.accesosalud');
+        }elseif ($cliente == 'entertainment'){
+            return view('home.casos.entertainment');
         }
 
 
