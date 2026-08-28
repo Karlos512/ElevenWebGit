@@ -271,13 +271,13 @@ window.addEventListener("unload", cleanup);
                         line-height:1.02;
                    ">
                     Con el lanzamiento de <strong>Cliente <br>
-                    Consentido</strong>, Liverpool buscaba <br>
-                    presentar una propuesta de <br>
-                    beneficios personalizada <br>
-                    mediante una comunicación <br>
-                    capaz de simplificar un <br>
-                    programa complejo y hacerlo <br>
-                    relevante para millones de <br>
+                    Consentido</strong>, Liverpool buscaba
+                    presentar una propuesta de 
+                    beneficios personalizada 
+                    mediante una comunicación 
+                    capaz de simplificar un 
+                    programa complejo y hacerlo 
+                    relevante para millones de 
                     clientes.
                 </p>
 
