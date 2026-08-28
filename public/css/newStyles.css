@@ -686,7 +686,77 @@
 }
 
 /* ----------- SLIDER BANNER BLOG ---------------------------- */
-/* Sección Contenedora */
+/* Utilidades de Color */
+.text-orange {
+    color: #ff4a00 !important;
+}
+.border-orange {
+    border-color: #ff4a00 !important;
+}
+.text-gray {
+    color: #aaaaaa !important;
+}
+.max-w-7xl {
+    max-width: 1320px;
+}
+
+/* TÍTULO PRINCIPAL */
+.blog-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+}
+
+/* CONTENEDOR VISOR DERECHO */
+.blog-image-viewport {
+    width: 100%;
+    aspect-ratio: 16 / 10; /* Proporción ideal para fotos horizontales */
+    border-radius: 24px;
+    overflow: hidden;
+    background-color: #121212;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* SLIDES (Posicionados absolutamente uno encima de otro) */
+.blog-slide-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out;
+}
+
+.blog-slide-item.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.blog-slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* BARRA DE PROGRESO DE CONTROL */
+.blog-progress-bar {
+    width: 140px;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.2);
+    position: relative;
+    border-radius: 2px;
+}
+
+.blog-progress-fill {
+    height: 100%;
+    background-color: #ff4a00;
+    transition: width 0.4s ease;
+}
+
+/*
 .blog-hero-section {
     min-height: 80vh;
     display: flex;
@@ -707,7 +777,6 @@
     font-weight: 300;
 }
 
-/* Wrapper del Slider e Imagen Rotada */
 .blog-hero-main-wrapper {
     height: 420px;
     display: flex;
@@ -719,13 +788,13 @@
     width: 300px;
     height: 400px;
     position: relative;
-    transform: rotate(-6deg); /* Inclinación editorial */
+    transform: rotate(-6deg);
     transition: transform 0.5s ease;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
 }
 
 .blog-card-slider:hover {
-    transform: rotate(-3deg) scale(1.02); /* Sutil efecto hover */
+    transform: rotate(-3deg) scale(1.02);
 }
 
 .blog-card-item {
@@ -747,7 +816,6 @@
     object-fit: cover;
 }
 
-/* Overlay para oscurecer ligeramente la imagen y dar contraste al texto */
 .blog-card-overlay {
     position: absolute;
     inset: 0;
@@ -758,20 +826,17 @@
     );
 }
 
-/* Título Masivo Sobrepuesto */
 .blog-hero-title {
     z-index: 10;
-    pointer-events: none; /* Permite interactuar con lo de abajo si fuera necesario */
+    pointer-events: none;
     font-size: 4.5rem;
     font-weight: 900;
     line-height: 0.95;
     letter-spacing: -0.03em;
     color: #ffffff;
-    /* Sombra de texto suave para garantizar legibilidad extrema sobre cualquier foto */
     text-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
 }
 
-/* Indicadores / Barra de Progreso */
 .text-orange {
     color: #ff4a00;
 }
@@ -799,7 +864,7 @@
         width: 220px;
         height: 300px;
     }
-}
+} */
 /* ------------------------------------------------------------------------------------------------------ */
 /* Tipografía Masiva Alineada */
 .blog-tag {
