@@ -238,17 +238,6 @@ window.addEventListener("unload", cleanup);
 
         </div>
 
-        <!-- TEXTO SUPERIOR DERECHO -->
-        <div class="position-absolute d-none d-md-block"
-             style="
-                top:10%;
-                left:54%;
-             ">
-            <span class="font-mono extra-small text-white">
-                CASOS DE ÉXITO
-            </span>
-        </div>
-
     </div>
 
 
