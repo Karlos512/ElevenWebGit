@@ -185,7 +185,7 @@ window.addEventListener("unload", cleanup);
              style="
                 left: 9%;
                 bottom: 20%;
-                max-width: 420px;
+                max-width: 600px;
              ">
 
             <!-- TAG -->
@@ -196,6 +196,7 @@ window.addEventListener("unload", cleanup);
                         color:#111;
                         padding:7px 14px;
                         border-radius:30px;
+                        border: none;
                         display:inline-block;
                       ">
                     TAG_ Brand Strategy & Creative Platforms

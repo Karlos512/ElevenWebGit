@@ -1412,7 +1412,7 @@
 .case-hero-image-wrapper {
     width: 100%;
     aspect-ratio: 21 / 9; /* Proporción panorámica estilo cine */
-    max-height: 520px;
+    max-height: 1020px;
     overflow: hidden;
     background-color: #1a1a1a;
 }

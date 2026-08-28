@@ -647,55 +647,6 @@
                     </div>
 
                 </div>
-
-                {{-- ----------------------------------------------------------------------------------------------------- --}}
-                {{-- ---------------------------------------------DECATHLON----------------------------------------------- --}}
-                {{-- ----------------------------------------------------------------------------------------------------- --}}
-
-                <div class="row align-items-center mb-5 pb-5">
-
-                    <div class="col-12 col-md-5 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
-                        <div class="case-meta font-mono text-uppercase mb-3 extra-small">
-                            <span class="text-white">AÑO</span>
-                            <span class="text-orange">2025
-                            </span>
-                            <span class="text-gray">| TAG_Creative Production & Media Adaptation</span>
-                        </div>
-
-                        <h2 class="case-title fw-black text-uppercase mb-3">DECATHLON</h2>
-
-                        <h3 class="case-subtitle fw-bold mb-3">Producción de Contenido y Adaptación para Medios</h3>
-
-                        <div class="case-tags font-mono text-orange mb-4 extra-small">
-                            Creative Production · Media Adaptation · Brand Consistency
-                        </div>
-
-                        <p class="case-description text-gray">
-                            Como parte de la comunicación de Decathlon, colaboramos en la producción y adaptación de materiales creativos para diferentes formatos y canales de medios, asegurando que cada pieza respetara los lineamientos globales de la marca y mantuviera una identidad visual consistente en cada punto de contacto.
-                        </p>
-                    </div>
-
-                    <div class="col-12 col-md-7 order-1 order-md-2">
-                        <div class="case-media-wrapper mb-4">
-                            <img src="{{ asset('images/casos/catalogo/decatlon.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
-                        </div>
-
-                        <div class="discover-action-wrap">
-                            <a href="#" class="btn-discover d-inline-flex align-items-center text-white text-decoration-none font-mono">
-                                <span class="discover-icon rounded-circle border border-white d-flex align-items-center justify-content-center me-3">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                        <line x1="5" y1="12" x2="19" y2="12"></line>
-                                        <polyline points="12 5 19 12 12 19"></polyline>
-                                    </svg>
-                                </span>
-                                <span class="discover-text text-uppercase tracking-wide text-gray extra-small">
-                                    DESCUBRIR EL PROYECTO
-                                </span>
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
         {{-- fin --}}
     </div>
 </section>
