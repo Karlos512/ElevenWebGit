@@ -9,7 +9,7 @@
     <div class="banner-content">
         <h1 class="hero-main-title text-uppercase">
             It´s time <br class="d-none d-sm-inline">
-            to create.
+            to create
         </h1>
 
         <!-- Subtítulo con efecto de máquina de escribir -->
