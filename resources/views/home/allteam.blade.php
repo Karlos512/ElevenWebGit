@@ -23,7 +23,7 @@
             <div class="col-lg-4 mb-4">
                 <h1 class="hero-team-title">
                     <span class="text-solid">OUR</span><br>
-                    <span class="text-solid">TEAM.</span>
+                    <span class="text-solid">TEAM</span>
                 </h1>
                 <blockquote class="team-manifesto mt-4">
                     Un colectivo de mentes inquietas que <br>

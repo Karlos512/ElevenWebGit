@@ -12,7 +12,7 @@
 
             <div class="col-12 col-md-3 text-md-end mb-3 mb-md-0 order-2 order-md-1">
                 <p class="side-caption font-mono mb-0">
-                    THESE STORIES SPEAK<br>FOR THEMSELVES.
+                    THESE STORIES SPEAK<br>FOR THEMSELVES
                 </p>
             </div>
 
@@ -20,13 +20,13 @@
                 <h1 class="main-hero-title text-uppercase fw-black mb-0">
                     <span class="d-block line-1">WE</span>
                     <span class="d-block line-2 blurred-text">DON’T DO</span>
-                    <span class="d-block line-3">LUCKY SHOTS.</span>
+                    <span class="d-block line-3">LUCKY SHOTS</span>
                 </h1>
             </div>
 
             <div class="col-12 col-md-3 text-md-start order-3">
                 <p class="side-caption font-mono mb-0">
-                    JUST SHARP WORK<br>WITH BOLD IDEAS.
+                    JUST SHARP WORK<br>WITH BOLD IDEAS
                 </p>
             </div>
 

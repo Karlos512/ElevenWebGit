@@ -26,12 +26,12 @@
                 <h1><strong>AVISO DE PRIVACIDAD INTEGRAL</strong></h1>
 <p><span style="font-weight: 400;">En cumplimiento de la Ley Federal de Protecci&oacute;n de Datos Personales en Posesi&oacute;n de los Particulares (en lo sucesivo la &ldquo;LFPD&rdquo;), su Reglamento y otras disposiciones aplicables, y con el objeto de que pueda decidir sobre el tratamiento que podemos dar a su informaci&oacute;n, ponemos a su disposici&oacute;n este Aviso de Privacidad en el que explicamos c&oacute;mo podemos usar sus datos personales, identificando a la entidad responsable; las finalidades que perseguimos; los terceros con quienes podemos o debemos compartir esta informaci&oacute;n; los mecanismos para que pueda ejercer sus derechos, entre otra informaci&oacute;n.</span></p>
 <h1><strong>&iquest;Qui&eacute;n es el responsable de sus datos personales?</strong></h1>
-<p><span style="font-weight: 400;">ELEVEN ADVERTISING GROUP</span><span style="font-weight: 400;"> (en adelante el &ldquo;Responsable&rdquo;) es el Responsable de sus datos personales. El Responsable se&ntilde;ala como domicilio para o&iacute;r y recibir notificaciones el ubicado en: </span><span style="font-weight: 400;">11000 FERNANDO ALENCASTRE, MIGUEL HIDALGO</span><span style="font-weight: 400;">,CIUDAD DE MEXICO</span></p>
+<p><span style="font-weight: 400;">ELEVEN ADVERTISING GROUP</span><span style="font-weight: 400;"> (en adelante el &ldquo;Responsable&rdquo;) es el Responsable de sus datos personales. El Responsable se&ntilde;ala como domicilio para o&iacute;r y recibir notificaciones el ubicado en: </span><span style="font-weight: 400;">11000 FERNANDO ALENCASTRE, MIGUEL HIDALGO</span><span style="font-weight: 400;">, CIUDAD DE MEXICO</span></p>
 <h1><strong>&iquest;Qu&eacute; datos personales podemos recabar?</strong></h1>
 <p><span style="font-weight: 400;">Para las finalidades indicadas en el presente Aviso de Privacidad, el Responsable podr&aacute; recabar las siguientes categor&iacute;as de datos personales:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">Datos identificativos y de contacto. NOMBRE</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">Datos electr&oacute;nico. EMAIL</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Datos electr&oacute;nicos. EMAIL</span></li>
 </ul>
 <h1><strong>&iquest;Solicitamos datos personales sensibles?</strong></h1>
 <p><span style="font-weight: 400;">Para el cumplimiento de las finalidades informadas en este Aviso de Privacidad el Responsable no recabar&aacute; ni tratar&aacute; datos personales sensibles.</span></p>

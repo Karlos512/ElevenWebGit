@@ -38,8 +38,8 @@
         <div class="row mb-5">
             <div class="col-8">
                 <h2 class="about-main-title text-uppercase">
-                    Esto es 11:11. <br>
-                    Esto es Eleven.
+                    Esto es 11:11 <br>
+                    Esto es Eleven
                 </h2>
             </div>
             <div class="col-4">
@@ -82,7 +82,7 @@
 
         <!-- ENCABEZADO DE LA SECCIÓN -->
         <div class="text-center mb-5">
-            <h2 class="casos-title text-uppercase fw-black mb-3">WHEN BRANDS ALIGN.</h2>
+            <h2 class="casos-title text-uppercase fw-black mb-3">WHEN BRANDS ALIGN</h2>
             <p class="casos-subtitle text-gray max-w-xl mx-auto">
                 Sabemos que no existe una sola fórmula para todas las marcas.<br>
                 Por eso integramos estrategia, data, creatividad y ejecución en un mismo flujo de trabajo.
@@ -478,11 +478,11 @@
                 <!-- Título masivo al estilo Eleven -->
                 <h2 class="contact-title text-uppercase">
                     It´s 11:11<br>
-                    somewhere.
+                    somewhere
                 </h2>
 
                 <p class="contact-sentence">
-                    Las buenas ideas no esperan.
+                    Las buenas ideas no esperan
                 </p>
 
                 <!-- Sub-grid: Texto de llamado a la acción + Formulario Livewire -->
@@ -528,26 +528,6 @@
 @section('scripts')
 <script>
     // alert("Ancho de la pantalla: " + screen.width + "px");
-
-    $('#clientslider').owlCarousel({
-        loop:true,
-        responsiveClass:true,
-        mouseDraggable: false,
-        autoplay: true,
-        margin: 5,
-        navigation:true,
-        responsive:{
-            0:{
-                items:1
-            },
-            600:{
-                items:2
-            },
-            1000:{
-                items:2
-            }
-        }
-    });
 
     const banner = document.getElementById('banner');
     const observerBanner = new IntersectionObserver(

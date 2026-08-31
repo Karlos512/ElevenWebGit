@@ -68,45 +68,26 @@ $(document).ready(function() {
 
 {{-- CARRUCEL --}}
 <script>
-    document.addEventListener('DOMContentLoaded', () => {
-    const slides = document.querySelectorAll('.blog-card-item');
-    const counter = document.getElementById('current-slide');
-    const progressBar = document.getElementById('progress-bar');
-
+    document.addEventListener("DOMContentLoaded", () => {
+    const slides = document.querySelectorAll(".blog-slide-item");
+    const currentSlideEl = document.getElementById("current-slide");
+    const progressFill = document.getElementById("blog-progress-fill");
     let currentIndex = 0;
-    const duration = 4000; // 4 segundos por imagen
-    let interval;
-    let progressInterval;
-    let progress = 0;
 
-    function showSlide(index) {
-        slides.forEach((slide, i) => {
-            slide.classList.toggle('active', i === index);
-        });
-        if (counter) {
-            counter.textContent = String(index + 1).padStart(2, '0');
-        }
+    function goToSlide(index) {
+        slides.forEach(slide => slide.classList.remove("active"));
+        slides[index].classList.add("active");
+
+        currentSlideEl.textContent = String(index + 1).padStart(2, '0');
+
+        const progressPercent = ((index + 1) / slides.length) * 100;
+        progressFill.style.width = `${progressPercent}%`;
     }
 
-    function startProgress() {
-        progress = 0;
-        clearInterval(progressInterval);
-        progressInterval = setInterval(() => {
-            progress += (100 / (duration / 50));
-            if (progressBar) progressBar.style.width = `${Math.min(progress, 100)}%`;
-        }, 50);
-    }
-
-    function nextSlide() {
+    setInterval(() => {
         currentIndex = (currentIndex + 1) % slides.length;
-        showSlide(currentIndex);
-        startProgress();
-    }
-
-    // Iniciar
-    showSlide(currentIndex);
-    startProgress();
-    interval = setInterval(nextSlide, duration);
+        goToSlide(currentIndex);
+    }, 4000);
 });
 </script>
 
