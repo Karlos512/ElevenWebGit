@@ -262,7 +262,7 @@
                 </div>
 
                 <p class="case-description text-gray">
-                    Ricitos de Oro buscaba fortalecer ese vínculo emocional en redes sociales mediante una comunicación que acompañará a madres y padres más allá del producto, convirtiéndose en una fuente constante de apoyo, inspiración y tranquilidad.
+                    Ricitos de Oro buscaba fortalecer ese vínculo emocional en redes sociales mediante una comunicación que acompañara a madres y padres más allá del producto, convirtiéndose en una fuente constante de apoyo, inspiración y tranquilidad.
                 </p>
             </div>
 

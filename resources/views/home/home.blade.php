@@ -165,7 +165,7 @@
                         <h4 class="service-title">BRAND STRATEGY & CREATIVE PLATFORMS</h4>
                     </div>
                     <ul class="service-list font-mono">
-                        <li style="color: #FF4A00 !important;">EKCO — COMUNICACIÓN DE CAMPAÑA 100 AÑOS</li>
+                        <li style="color: #FF4A00 !important;">EKCO — COMUNICACIÓN DE CAMPAÑA 90 AÑOS</li>
                         <li style="color: #FF4A00 !important;">LIVERPOOL — CLIENTE CONSENTIDO</li>
                         <li style="color: #FF4A00 !important;">PEPSI — LEGACY 120 AÑOS</li>
                     </ul>
