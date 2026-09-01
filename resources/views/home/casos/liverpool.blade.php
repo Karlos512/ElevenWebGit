@@ -180,7 +180,7 @@ window.addEventListener("unload", cleanup);
              alt="Liverpool Caso de Éxito"
              class="case-hero-img w-100">
 
-     
+
 
         <!-- CONTENIDO SOBRE EL HERO -->
         <div class="position-absolute"
@@ -261,12 +261,12 @@ window.addEventListener("unload", cleanup);
                    ">
                     Con el lanzamiento de <strong>Cliente <br>
                     Consentido</strong>, Liverpool buscaba
-                    presentar una propuesta de 
-                    beneficios personalizada 
-                    mediante una comunicación 
-                    capaz de simplificar un 
-                    programa complejo y hacerlo 
-                    relevante para millones de 
+                    presentar una propuesta de
+                    beneficios personalizada
+                    mediante una comunicación
+                    capaz de simplificar un
+                    programa complejo y hacerlo
+                    relevante para millones de
                     clientes.
                 </p>
 
@@ -285,7 +285,7 @@ window.addEventListener("unload", cleanup);
 
                 <!-- TEXTO BLANCO -->
                 <p class="case-text-long text-gray mb-0">
-                     A partir de este reto, diseñamos la estrategia creativa de <br>
+                    A partir de este reto, diseñamos la estrategia creativa de <br>
                     lanzamiento y construimos un sistema de comunicación <br>
                     basado en piezas audiovisuales y motion design, concebidas <br>
                     para simplificar la experiencia del programa sin perder <br>
@@ -347,7 +347,7 @@ window.addEventListener("unload", cleanup);
                             font-size:25px;
                             line-height:1;
                          ">
-                            ↘
+                            &#x2198;&#xFE0E;
                         </span>
 
                     </div>

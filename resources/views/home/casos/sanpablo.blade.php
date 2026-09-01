@@ -90,17 +90,17 @@
                         font-size:clamp(1.5rem, 2.3vw, 2.35rem);
                         line-height:1.02;
                    ">
-                   <strong>San Pablo Natural</strong> buscaba fortalecer 
-                   su presencia digital construyendo 
-                   una comunicación capaz de reflejar 
-                   una visión moderna del bienestar y 
-                   conectar con consumidores 
-                   interesados en una vida más 
-                   equilibrada, consciente y saludable. El 
-                   reto consistía en desarrollar una 
-                   identidad de contenido que 
-                   trascendiera la comunicación de 
-                   producto para generar una conexión 
+                   <strong>San Pablo Natural</strong> buscaba fortalecer
+                   su presencia digital construyendo
+                   una comunicación capaz de reflejar
+                   una visión moderna del bienestar y
+                   conectar con consumidores
+                   interesados en una vida más
+                   equilibrada, consciente y saludable. El
+                   reto consistía en desarrollar una
+                   identidad de contenido que
+                   trascendiera la comunicación de
+                   producto para generar una conexión
                    más profunda con su comunidad.
                 </p>
 
@@ -124,10 +124,10 @@
 
                 <!-- TEXTO BLANCO -->
                 <p class="case-text-long text-gray mb-0">
-                     La propuesta se apoyó en una dirección de arte coherente con <br>
+                    La propuesta se apoyó en una dirección de arte coherente con <br>
                     el posicionamiento de la marca, cuidando que cada pieza <br>
                     transmitiera cercanía, equilibrio y autenticidad. Más que <br>
-                    generar publicaciones aisladas, desarrollamos una comunicación <br> 
+                    generar publicaciones aisladas, desarrollamos una comunicación <br>
                     capa
                 </p>
 
@@ -194,9 +194,9 @@
                             font-size:clamp(1.2rem, 2vw, 1.7rem);
                             line-height:1.35;
                        ">
-                        La estrategia permitió posicionar a <strong>San Pablo Natural</strong> como una marca 
-                        referente en engagement dentro de su categoría, liderando indicadores de 
-                        interacción frente a competidores y demostrando que una narrativa 
+                        La estrategia permitió posicionar a <strong>San Pablo Natural</strong> como una marca
+                        referente en engagement dentro de su categoría, liderando indicadores de
+                        interacción frente a competidores y demostrando que una narrativa
                         editorial consistente puede generar comunidades más activas y relevantes.
                     </p>
 
@@ -218,7 +218,7 @@
 
 </div>
 
-    
+
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
 
@@ -357,7 +357,7 @@
         </div>
 
     </div>
-    
+
 </div>
 
 
