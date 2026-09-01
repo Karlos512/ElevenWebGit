@@ -171,81 +171,203 @@ window.addEventListener("unload", cleanup);
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- 2. HERO DE IMAGEN PRINCIPAL (ANCHO COMPLETO / BORDES RECTOS) -->
-    <div class="case-hero-image-wrapper mb-5 px-3 px-md-4">
-        <img src="{{ asset('images/casos/casos.png') }}" alt="PEPSI LEGACY Caso de Éxito" class="case-hero-img">
+       <!-- =========================================================
+         HERO
+    ========================================================== -->
+    <div class="case-hero-image-wrapper mb-5 px-3 px-md-4 position-relative">
+
+        <img src="{{ asset('images/casos/ricitosbanner.png') }}"
+             alt="Ricitos de Oro Casos de Èxito"
+             class="case-hero-img w-100">
+
+        <!-- CONTENIDO SOBRE EL HERO -->
+        <div class="position-absolute"
+             style="
+                left: 9%;
+                bottom: 20%;
+                max-width: 900px;
+             ">
+
+            <!-- TAG -->
+            <div class="mb-3">
+                <span class="tag-pill font-mono extra-small text-orange"
+                      style="
+                        background:#fff;
+                        color:#111;
+                        padding:7px 14px;
+                        border-radius:30px;
+                        border: none;
+                        display:inline-block;
+                      ">
+                      TAG_Social Media & Brand Content
+                </span>
+            </div>
+
+            <!-- TÍTULO -->
+            <h1 class="case-detail-title text-uppercase fw-black mb-0"
+                style="
+                    color:#fff;
+                    font-size:clamp(3.5rem, 7vw, 6rem);
+                    line-height:.85;
+                ">
+                RICITOS DE ORO
+            </h1>
+
+            <!-- SUBTÍTULO -->
+            <h3 class="case-detail-subtitle fw-bold mb-2"
+                style="
+                    color:#fff;
+                    font-size:clamp(1.2rem, 2vw, 2rem);
+                ">
+                Estrategia de Social Media y Producción de Contenido
+            </h3>
+
+            <!-- TAGS -->
+            <div class="font-mono text-orange extra-small"
+                 style="
+                    background:#FF4A00;
+                    color:#fff !important;
+                    display:inline-block;
+                    padding:7px 14px;
+                    border-radius:30px;
+                 ">
+                 Brand Content · Social Media · Art Direction
+            </div>
+
+        </div>
+
     </div>
 
+
+    <!-- =========================================================
+         CONTENIDO PRINCIPAL
+    ========================================================== -->
     <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
-        <!-- 3. BLOQUE INFORMATIVO (2 COLUMNAS) -->
-        <div class="row my-5">
+        <!-- =====================================================
+             BLOQUE INTRODUCTORIO
+        ====================================================== -->
+        <div class="row my-5 py-md-4 gx-md-5">
 
-            <!-- Columna Izquierda -->
-            <div class="col-12 col-md-6 pe-md-4 mb-4 mb-md-0">
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="col-12 col-md-5 mb-5 mb-md-0">
 
-                <div class="mb-4">
-                    <span class="tag-pill font-mono extra-small text-orange">
-                        TAG_ Brand Strategy & Creative Platforms
-                    </span>
-                </div>
-
-                <h1 class="case-detail-title text-uppercase fw-black mb-3 text-nowrap">
-                    RICITOS DE ORO
-                </h1>
-
-                <h3 class="case-detail-subtitle fw-bold mb-3">
-                    Estrategia Social Media y Producción de Contenido
-                </h3>
-
-                <div class="case-tags font-mono text-orange mb-4 extra-small">
-                    Brand Content · Social Media · Art Direction
-                </div>
-
-                <p class="case-text-short text-gray">
-                    Desde 2023, Eleven acompaña la evolución digital de Ricitos de Oro
-                    construyendo una estrategia de contenido capaz de evolucionar junto
-                    con las necesidades de madres, padres y nuevas plataformas.
-                </p>
-
-                <p class="case-text-short text-gray">
-                    La estrategia ha evolucionado de forma constante para responder a los
-                    cambios de las plataformas y de la audiencia, combinando contenido
-                    orgánico, campañas de pauta y coberturas especiales que permiten
-                    mantener vigente la conversación alrededor de la marca sin perder
-                    cercanía ni consistencia.
+                <p class="case-text-long mb-0"
+                   style="
+                        font-size:clamp(1.5rem, 2.3vw, 2.35rem);
+                        line-height:1.02;
+                   ">
+                   Más que gestionar canales 
+                   digitales, construimos una 
+                   estrategia de comunicación que 
+                   ha evolucionado junto con la 
+                   marca, fortaleciendo su 
+                   relevancia y la relación con su 
+                   comunidad a lo largo del tiempo.
                 </p>
 
             </div>
 
 
-            <!-- Columna Derecha -->
-            <div class="col-12 col-md-6 ps-md-4">
+            <!-- COLUMNA DERECHA -->
+            <div class="col-12 col-md-6 offset-md-1">
 
-                <div class="d-none d-md-block" style="height: 230px;"></div>
-
-                <p class="case-text-long text-gray mb-4">
-                    Los resultados reflejan el impacto de un trabajo sostenido. Entre 2023 y<br>
-                    2025, Instagram duplicó su comunidad al crecer de <strong>11,477 a 25,594<br>
-                    seguidores (+123%)</strong>, mientras que TikTok pasó de ser un canal emergente<br>
-                    a convertirse en uno de los principales motores de descubrimiento,<br>
-                    alcanzando <strong>30,073 seguidores, 2.26 millones de reproducciones</strong> y un<br>
-                    crecimiento de 162% durante 2025. En el mismo periodo, la estrategia<br>
-                    permitió fortalecer el desempeño general de la marca con incrementos<br>
-                    en alcance, interacción y reconocimiento en las plataformas con mayor<br>
-                    potencial de crecimiento.
+                <!-- TEXTO NARANJA -->
+                <p class="case-text-long text-orange mb-4">
+                    Desde 2023, Eleven acompaña la evolución digital de Ricitos de <br>
+                    Oro construyendo una estrategia de contenido capaz de <br>
+                    evolucionar junto con las necesidades de madres, padres y <br>
+                    nuevas plataformas.
                 </p>
 
-                <p class="case-text-long text-gray">
-                    Más que gestionar canales digitales, construimos una estrategia de<br>
-                    comunicación que ha evolucionado junto con la marca, fortaleciendo su<br>
-                    relevancia y la relación con su comunidad a lo largo del tiempo.
+                <!-- TEXTO BLANCO -->
+                <p class="case-text-long text-gray mb-0">
+                     La estrategia ha evolucionado de forma constante para <br>
+                    responder a los cambios de las plataformas y de la audiencia, <br>
+                    combinando contenido orgánico, campañas de pauta y <br>
+                    coberturas especiales que permiten mantener vigente la <br>
+                    conversación alrededor de la marca sin perder cercanía ni <br>
+                    consistencia.
                 </p>
 
             </div>
 
         </div>
 
+
+        <!-- =====================================================
+             RESULTADOS
+        ====================================================== -->
+        <div class="row justify-content-center my-5">
+
+            <div class="col-12 col-md-11">
+
+                <div class="rounded-5 p-4 p-md-5"
+                     style="
+                        background:#242424;
+                     ">
+
+                    <!-- ENCABEZADO RESULTADOS -->
+                    <div class="mb-4"
+                         style="
+                            background:#fff;
+                            color:#111;
+                            border-radius:50px;
+                            width:fit-content;
+                            min-width:305px;
+                            padding:8px 10px 8px 35px;
+                            display:flex;
+                            align-items:center;
+                            justify-content:space-between;
+                            gap:30px;
+                         ">
+
+                        <span class="font-mono"
+                              style="
+                                font-size:1rem;
+                                letter-spacing:3px;
+                              ">
+                            RESULTADOS
+                        </span>
+
+                        <span style="
+                            width:42px;
+                            height:42px;
+                            border-radius:50%;
+                            background:#000;
+                            display:flex;
+                            align-items:center;
+                            justify-content:center;
+                            color:#FF4A00;
+                            font-size:25px;
+                            line-height:1;
+                         ">
+                            &#x2198;&#xFE0E;
+                        </span>
+
+                    </div>
+
+                    <!-- TEXTO RESULTADOS -->
+                    <p class="mb-0"
+                       style="
+                            font-size:clamp(1.90rem, 2vw, 1.7rem);
+                            line-height:1.35;
+                       ">
+                       Los resultados reflejan el impacto de un trabajo sostenido. Entre 2023 y 2025, <br>
+                       Instagram duplicó su comunidad al crecer de <strong>11,477 a 25,594</strong> seguidores <br>
+                       (+123%), mientras que TikTok pasó de ser un canal emergente a convertirse <br>
+                       en uno de los principales motores de descubrimiento, alcanzando <strong>30,073 <br> 
+                       seguidores, 2.26 millones de reproducciones</strong> y un crecimiento de <strong>162% <br> 
+                       durante 2025.</strong> En el mismo periodo, la estrategia permitió fortalecer el <br>
+                       desempeño general de la marca con incrementos en alcance, interacción y <br>
+                       reconocimiento en las plataformas con mayor potencial de crecimiento.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
 
         <!-- Banner -->
         <div class="case-card-wrapper my-5">

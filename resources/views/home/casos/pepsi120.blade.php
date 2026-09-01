@@ -177,7 +177,7 @@ window.addEventListener("unload", cleanup);
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4 position-relative">
 
         <img src="{{ asset('images/casos/pepsilegacybanner.png') }}"
-             alt="Liverpool Caso de Éxito"
+             alt="Pepsi Legacy Casos de Éxito"
              class="case-hero-img w-100">
 
      
@@ -268,7 +268,7 @@ window.addEventListener("unload", cleanup);
                     ícono global. El reto consistía en 
                     convertir más de un siglo de legado en 
                     una propuesta relevante para las 
-                    audiencias actuales..
+                    audiencias actuales.
                 </p>
 
             </div>
