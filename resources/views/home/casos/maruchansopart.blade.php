@@ -129,7 +129,7 @@
                     permitió que SOPART formara parte de conversaciones 
                     auténticas dentro de la comunidad creativa, fortaleciendo el 
                     posicionamiento de Maruchan como una marca que impulsa 
-                    el talento emergente. 
+                    el talento emergente.
                 </p>
 
             </div>

@@ -318,7 +318,7 @@
 
     <!-- Banner -->
     <div class="case-card-wrapper my-5">
-        <img src="{{ asset('images/casos/accesosalud.png') }}" alt=" Dr. Beckman" class="case-card-img" loading="lazy" decoding="async">
+        <img src="{{ asset('images/casos/accesosalud.png') }}" alt=" Acceso Salud" class="case-card-img" loading="lazy" decoding="async">
     </div>
 
 </div>

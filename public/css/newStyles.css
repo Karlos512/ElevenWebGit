@@ -1505,7 +1505,7 @@
     letter-spacing: -0.03em;
     line-height: 0.9;
     color: #ffffff;
-    font-weight: 800;
+    font-weight: 950;
 }
 
 .case-detail-subtitle {
@@ -1596,6 +1596,10 @@
     line-height: 0.88;
     letter-spacing: -0.02em;
     font-weight: 900;
+}
+
+.space-tittle{
+    margin-top: 1rem;
 }
 
 /* --------------------------------------------------------- */
