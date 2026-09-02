@@ -291,7 +291,7 @@
                             font-size:28px;
                             line-height:1;
                         ">
-                            ↘
+                            &#x2198;&#xFE0E;
                         </span>
 
                     </div>
