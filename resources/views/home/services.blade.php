@@ -28,7 +28,7 @@
                         </div>
                         <div class="service-content">
                             <p>
-                                Estrategia e implementación de campañas personalizadas
+                                Estrategia e implementación de campañas personalizadas.
                                 Cada marca tiene un camino distinto. Creamos planes estratégicos hechos a medida
                                 y los llevamos a la acción con precisión y creatividad.
                             </p>
@@ -68,8 +68,8 @@
                         </div>
                         <div class="service-content">
                             <p>
-                                Las comunidades son el nuevo poder de las marcas. Generamos estrategias
-                                digitales que inspiran conversación, conexión y lealtad.
+                                {{-- <strong>Estrategia de Medios Digitales y Tradicionales</strong> --}}
+                                Maximizamos el impacto combinando performance digital con la fuerza de los medios tradicionales. Alcance total, resultados reales.
                             </p>
                         </div>
                     </div>

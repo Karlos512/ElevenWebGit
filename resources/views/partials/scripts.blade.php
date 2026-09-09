@@ -27,7 +27,7 @@ $(document).ready(function() {
 
 <script>
     document.addEventListener('DOMContentLoaded', () => {
-    const textToType = "WHEN EVERYTHING ALIGNS, IDEAS IGNITE.";
+    const textToType = "WHEN EVERYTHING ALIGNS, IDEAS IGNITE";
     const targetElement = document.getElementById('typing-text');
     const cursor = document.querySelector('.typing-cursor');
     let hasAnimated = false;

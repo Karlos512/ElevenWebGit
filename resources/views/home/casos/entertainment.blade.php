@@ -92,13 +92,13 @@
                         font-size:clamp(1.5rem, 2.3vw, 2.35rem);
                         line-height:1.02;
                    ">
-                    <strong>Durante más de cuatro años hemos 
-                        colaborado con estudios y plataformas de 
-                        entretenimiento desarrollando materiales 
-                        creativos para el lanzamiento de 
+                    <strong>Durante más de cuatro años hemos
+                        colaborado con estudios y plataformas de
+                        entretenimiento desarrollando materiales
+                        creativos para el lanzamiento de
                         películas, series y producciones
                         originales.</strong>
-                    
+
                 </p>
 
             </div>
@@ -109,10 +109,10 @@
 
                 <!-- TEXTO NARANJA -->
                 <p class="case-text-long text-orange mb-4">
-                   Nuestro trabajo abarca desde el desarrollo de key art, 
-                   identidad visual, EPKs y fotografía promocional hasta 
-                   materiales para prensa, activos digitales y contenidos para 
-                   redes sociales, adaptando cada pieza a los distintos formatos y 
+                   Nuestro trabajo abarca desde el desarrollo de key art,
+                   identidad visual, EPKs y fotografía promocional hasta
+                   materiales para prensa, activos digitales y contenidos para
+                   redes sociales, adaptando cada pieza a los distintos formatos y
                    ventanas de comunicación que requiere una producción.
                 </p>
 
@@ -179,9 +179,9 @@
                             font-size:clamp(1.2rem, 2vw, 1.7rem);
                             line-height:1.35;
                        ">
-                        Trabajar con marcas globales como Disney, Netflix, Prime Video y HBO nos ha 
-                        permitido desarrollar procesos creativos bajo altos estándares de calidad, 
-                        confidencialidad y velocidad de ejecución, entendiendo que cada activo 
+                        Trabajar con marcas globales como Disney, Netflix, Prime Video y HBO nos ha
+                        permitido desarrollar procesos creativos bajo altos estándares de calidad,
+                        confidencialidad y velocidad de ejecución, entendiendo que cada activo
                         forma parte de la construcción de una historia antes de llegar a su audiencia.
                     </p>
 
@@ -201,7 +201,7 @@
         <div class="row g-3 g-md-4 my-4">
             <div class="col-6">
                 <div class="case-card-wrapper h-100">
-                    <img src="{{ asset('images/casos/Un-Viaje-al-Corazón-Ventana-Vertical_4-5 1.png') }}" alt="Un Viaje al Corazón" class="case-card-img" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/casos/un_viaje_al_corazon.png') }}" alt="Un Viaje al Corazón" class="case-card-img" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-6">

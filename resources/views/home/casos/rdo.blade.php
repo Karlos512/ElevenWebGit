@@ -257,13 +257,7 @@ window.addEventListener("unload", cleanup);
                         font-size:clamp(1.5rem, 2.3vw, 2.35rem);
                         line-height:1.02;
                    ">
-                   Más que gestionar canales 
-                   digitales, construimos una 
-                   estrategia de comunicación que 
-                   ha evolucionado junto con la 
-                   marca, fortaleciendo su 
-                   relevancia y la relación con su 
-                   comunidad a lo largo del tiempo.
+                  Desde 2023, Eleven acompaña la evolución digital de <strong>Ricitos de Oro</strong> construyendo una estrategia de contenido capaz de evolucionar junto con las necesidades de madres, padres y nuevas plataformas.
                 </p>
 
             </div>
@@ -274,15 +268,7 @@ window.addEventListener("unload", cleanup);
 
                 <!-- TEXTO NARANJA -->
                 <p class="case-text-long text-orange mb-4">
-                    Desde 2023, Eleven acompaña la evolución digital de Ricitos de <br>
-                    Oro construyendo una estrategia de contenido capaz de <br>
-                    evolucionar junto con las necesidades de madres, padres y <br>
-                    nuevas plataformas.
-                </p>
-
-                <!-- TEXTO BLANCO -->
-                <p class="case-text-long text-gray mb-0">
-                     La estrategia ha evolucionado de forma constante para <br>
+                    La estrategia ha evolucionado de forma constante para <br>
                     responder a los cambios de las plataformas y de la audiencia, <br>
                     combinando contenido orgánico, campañas de pauta y <br>
                     coberturas especiales que permiten mantener vigente la <br>
@@ -294,80 +280,181 @@ window.addEventListener("unload", cleanup);
 
         </div>
 
+        <!-- =========================================================
+            RESULTADOS
+        ========================================================== -->
+        <div class="row g-4 my-5">
 
-        <!-- =====================================================
-             RESULTADOS
-        ====================================================== -->
-        <div class="row justify-content-center my-5">
+            <!-- RESULTADO 1 -->
+            <div class="col-12 col-md-4">
+                <div class="h-100 rounded-5 p-4 p-md-5"
+                    style="
+                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
+                        min-height:390px;
+                    ">
 
-            <div class="col-12 col-md-11">
+                    <h3 class="fw-bold mb-3"
+                        style="
+                            font-size:clamp(2rem, 3vw, 2.7rem);
+                            line-height:.95;
+                        ">
+                        Crecimiento
+                        de 123% en
+                        Instagram,
+                    </h3>
 
-                <div class="rounded-5 p-4 p-md-5"
-                     style="
+                    <p class="mb-0"
+                    style="
+                            font-size:clamp(1.25rem, 2vw, 1.7rem);
+                            line-height:1.12;
+                    ">
+                        pasando de <strong>11,477 a 25,594 seguidores</strong> entre 2023 y 2025.
+                    </p>
+
+                </div>
+            </div>
+
+
+            <!-- RESULTADO 2 -->
+            <div class="col-12 col-md-4">
+                <div class="h-100 rounded-5 p-4 p-md-5"
+                    style="
+                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
+                        min-height:390px;
+                    ">
+
+                    <h3 class="fw-bold mb-3"
+                        style="
+                            font-size:clamp(2rem, 3vw, 2.7rem);
+                            line-height:.95;
+                        ">
+                        30,073 seguidores en TikTok,
+                    </h3>
+
+                    <p class="mb-0"
+                    style="
+                            font-size:clamp(1.25rem, 2vw, 1.7rem);
+                            line-height:1.12;
+                    ">
+                        con un crecimiento de <strong>162%</strong> durante 2025.
+                    </p>
+
+                </div>
+            </div>
+
+
+            <!-- RESULTADO 3 -->
+            <div class="col-12 col-md-4">
+                <div class="h-100 rounded-5 p-4 p-md-5"
+                    style="
+                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
+                        min-height:390px;
+                    ">
+
+                    <h3 class="fw-bold mb-3"
+                        style="
+                            font-size:clamp(2rem, 3vw, 2.7rem);
+                            line-height:.95;
+                        ">
+                        2.26 millones de reproducciones en TikTok,
+                    </h3>
+
+                    <p class="mb-0"
+                    style="
+                            font-size:1.25rem;
+                            line-height:1.12;
+                    ">
+                        consolidándolo como uno de los principales motores de descubrimiento de la marca.
+                    </p>
+
+                </div>
+            </div>
+
+
+            <!-- RESULTADO 4 -->
+            <div class="col-12 col-md-4">
+                <div class="h-100 rounded-5 p-4 p-md-5"
+                    style="
+                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
+                        min-height:390px;
+                    ">
+
+                    <p class="mb-0"
+                    style="
+                            font-size:1.8rem;
+                            line-height:1.12;
+                    ">
+                        Incrementos en alcance, interacción y reconocimiento de marca mediante una estrategia sostenida en las plataformas con mayor potencial de crecimiento.
+                    </p>
+
+                </div>
+            </div>
+
+
+            <!-- RESULTADO 5 / CONCLUSIÓN -->
+            <div class="col-12 col-md-8">
+                <div class="h-100 rounded-5 p-4 p-md-5"
+                    style="
                         background:#242424;
-                     ">
+                        min-height:390px;
+                    ">
 
-                    <!-- ENCABEZADO RESULTADOS -->
+                    <!-- BOTÓN / ETIQUETA -->
                     <div class="mb-4"
-                         style="
+                        style="
                             background:#fff;
                             color:#111;
                             border-radius:50px;
                             width:fit-content;
-                            min-width:305px;
-                            padding:8px 10px 8px 35px;
+                            min-width:395px;
+                            padding:8px 10px 8px 45px;
                             display:flex;
                             align-items:center;
                             justify-content:space-between;
                             gap:30px;
-                         ">
+                        ">
 
                         <span class="font-mono"
-                              style="
+                            style="
                                 font-size:1rem;
                                 letter-spacing:3px;
-                              ">
+                            ">
                             RESULTADOS
                         </span>
 
                         <span style="
-                            width:42px;
-                            height:42px;
+                            width:48px;
+                            height:48px;
                             border-radius:50%;
                             background:#000;
                             display:flex;
                             align-items:center;
                             justify-content:center;
                             color:#FF4A00;
-                            font-size:25px;
+                            font-size:28px;
                             line-height:1;
-                         ">
+                        ">
                             &#x2198;&#xFE0E;
                         </span>
 
                     </div>
 
-                    <!-- TEXTO RESULTADOS -->
+
+                    <!-- TEXTO FINAL -->
                     <p class="mb-0"
-                       style="
-                            font-size:clamp(1.90rem, 2vw, 1.7rem);
-                            line-height:1.35;
-                       ">
-                       Los resultados reflejan el impacto de un trabajo sostenido. Entre 2023 y 2025, <br>
-                       Instagram duplicó su comunidad al crecer de <strong>11,477 a 25,594</strong> seguidores <br>
-                       (+123%), mientras que TikTok pasó de ser un canal emergente a convertirse <br>
-                       en uno de los principales motores de descubrimiento, alcanzando <strong>30,073 <br> 
-                       seguidores, 2.26 millones de reproducciones</strong> y un crecimiento de <strong>162% <br> 
-                       durante 2025.</strong> En el mismo periodo, la estrategia permitió fortalecer el <br>
-                       desempeño general de la marca con incrementos en alcance, interacción y <br>
-                       reconocimiento en las plataformas con mayor potencial de crecimiento.
+                    style="
+                            font-size:clamp(1.25rem, 2vw, 1.65rem);
+                            line-height:1.12;
+                    ">
+                        Más que gestionar canales digitales, construimos una estrategia de comunicación que ha evolucionado junto con la marca, fortaleciendo su relevancia y la relación con su comunidad a lo largo del tiempo.
                     </p>
 
                 </div>
-
             </div>
 
         </div>
+
+        {{-- ----------------------------------- --}}
 
         <!-- Banner -->
         <div class="case-card-wrapper my-5">
@@ -470,7 +557,7 @@ window.addEventListener("unload", cleanup);
         <div class="case-card-wrapper my-5">
             <img src="{{ asset('images/casos/MG_TREBEL_HORIZONTAL_1 1.png') }}" alt="Ricitos de Oro" class="case-card-img" loading="lazy" decoding="async">
         </div>
-        
+
 
     </div>
 </div>

@@ -125,10 +125,19 @@
                 <!-- TEXTO BLANCO -->
                 <p class="case-text-long text-gray mb-0">
                     La propuesta se apoyó en una dirección de arte coherente con <br>
-                    el posicionamiento de la marca, cuidando que cada pieza <br>
-                    transmitiera cercanía, equilibrio y autenticidad. Más que <br>
-                    generar publicaciones aisladas, desarrollamos una comunicación <br>
-                    capa
+                    el posicionamiento de la marca, cuidando que cada pieza<br>
+                    transmitiera cercanía, equilibrio y autenticidad. Más que<br>
+                    generar publicaciones aisladas, desarrollamos una comunicación<br>
+                    capaz de construir una experiencia de marca consistente en cada<br>
+                    punto de contacto digital.
+                </p>
+                <br>
+                <p class="case-text-long text-gray mb-0">
+                    La estrategia permitió posicionar a San Pablo Natural como una<br>
+                    marca referente en engagement dentro de su categoría, liderando<br>
+                    indicadores de interacción frente a competidores y demostrando que<br>
+                    una narrativa editorial consistente puede generar comunidades <br>
+                    más activas y relevantes.
                 </p>
 
             </div>

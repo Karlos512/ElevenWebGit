@@ -91,26 +91,26 @@
 <section class="blog-feed-section bg-black text-white py-5 px-4">
     <div class="container-fluid max-w-7xl mx-auto">
 
-        <!-- 1. BARRA DE CATEGORÍAS (Filter Tabs) -->
+        <!-- Menu categorias -->
         <div class="blog-categories-wrapper mb-5 border-bottom border-secondary pb-3">
-            <ul class="nav nav-tabs blog-nav-tabs border-0 flex-nowrap overflow-auto gap-4">
+            <ul class="nav nav-tabs blog-nav-tabs border-0 flex-nowrap overflow-x-auto overflow-y-hidden gap-4">
                 <li class="nav-item">
-                    <button class="blog-tab-btn active" wire:click="filtra('')">TODOS</button>
+                    <button class="blog-tab-btn {{ $filtro == '' ? 'active' : '' }}" wire:click="filtra('')">TODOS</button>
                 </li>
                 <li class="nav-item">
-                    <button class="blog-tab-btn" wire:click="filtra('CULTURA DIGITAL')">CULTURA DIGITAL</button>
+                    <button class="blog-tab-btn {{ $filtro == 'CULTURA DIGITAL' ? 'active' : '' }}" wire:click="filtra('CULTURA DIGITAL')">CULTURA DIGITAL</button>
                 </li>
                 <li class="nav-item">
-                    <button class="blog-tab-btn" wire:click="filtra('BEHIND THE SCENES')">BEHIND THE SCENES</button>
+                    <button class="blog-tab-btn {{ $filtro == 'BEHIND THE SCENES' ? 'active' : '' }}" wire:click="filtra('BEHIND THE SCENES')">BEHIND THE SCENES</button>
                 </li>
                 <li class="nav-item">
-                    <button class="blog-tab-btn" wire:click="filtra('VOCES DEL EQUIPO')">VOCES DEL EQUIPO</button>
+                    <button class="blog-tab-btn {{ $filtro == 'VOCES DEL EQUIPO' ? 'active' : '' }}" wire:click="filtra('VOCES DEL EQUIPO')">VOCES DEL EQUIPO</button>
                 </li>
                 <li class="nav-item">
-                    <button class="blog-tab-btn" wire:click="filtra('NEWS ELEVEN')">NEWS ELEVEN</button>
+                    <button class="blog-tab-btn {{ $filtro == 'NEWS ELEVEN' ? 'active' : '' }}" wire:click="filtra('NEWS ELEVEN')">NEWS ELEVEN</button>
                 </li>
                 <li class="nav-item">
-                    <button class="blog-tab-btn" wire:click="filtra('PERSPECTIVA ESTRATEGICA')">PERSPECTIVA ESTRATÉGICA</button>
+                    <button class="blog-tab-btn {{ $filtro == 'PERSPECTIVA ESTRATEGICA' ? 'active' : '' }}" wire:click="filtra('PERSPECTIVA ESTRATEGICA')">PERSPECTIVA ESTRATÉGICA</button>
                 </li>
             </ul>
         </div>
@@ -119,52 +119,59 @@
         {{--nuevo diseño  --}}
 
     <div class="row g-5 align-items-start">
-
-        <!-- Columna Izquierda: Lista / Sidebar de Artículos -->
-        <div class="col-lg-5">
-            <div class="blog-list-wrapper d-flex flex-column gap-3">
-
-                @forEach($recientes as $key => $post)
-                <article class="blog-list-item active p-3" wire:click="cambiar({{ $key }})">
-                    <span class="blog-item-meta d-block text-orange small mb-1">{{ $post->tipo }}</span>
-                    <h4 class="blog-item-title m-0">{{ $post->titulo }}</h4>
-                    {{-- <div class="d-flex justify-content-between align-items-center mt-2">
-                        <span class="text-gray extra-small">5 min read</span>
-                        <span class="item-arrow">&rarr;</span>
-                    </div> --}}
-                </article>
-                @endforEach
-
-            </div>
-        </div>
-
-        <!-- Columna Derecha: Vista Previa / Destacado con Imagen -->
-        <div class="col-lg-7">
-            <div class="blog-featured-card bg-dark-card border border-secondary p-4 p-md-5 rounded">
-
-                <!-- Imagen de Portada del Artículo -->
-                <div class="featured-img-wrapper mb-4 rounded overflow-hidden">
-                    <img src="{{asset('storage/postsimages')}}/{{$nota->portada}}" wire:click="incrementar()" alt="Preview Blog" class="w-100 object-fit-cover" style="height: 280px; cursor: pointer">
+        @if(!empty($recientes))
+            <!-- Columna Izquierda: Lista / Sidebar de Artículos -->
+            <div class="col-lg-5">
+                <div class="blog-list-wrapper d-flex flex-column gap-3">
+                        @forEach($recientes as $key => $post)
+                        <article class="blog-list-item active p-3" wire:click="cambiar({{ $key }})">
+                            <span class="blog-item-meta d-block text-orange small mb-1">{{ $post->tipo }}</span>
+                            <h4 class="blog-item-title m-0">{{ $post->titulo }}</h4>
+                            {{-- <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="text-gray extra-small">5 min read</span>
+                                <span class="item-arrow">&rarr;</span>
+                            </div> --}}
+                        </article>
+                        @endforEach
                 </div>
-
-                <span class="badge bg-orange text-black font-mono mb-3">DESTACADO</span>
-
-                <h2 class="featured-title text-uppercase fw-black mb-3">
-                    {{ $nota->titulo }}
-                </h2>
-
-                <p class="featured-excerpt text-gray mb-4">
-                    {{ $nota->resumen}}
-                </p>
-
-                <a href="{{ route('post', $nota->slug) }}" class="btn-eleven-link d-inline-flex align-items-center gap-2 text-orange fw-bold text-decoration-none">
-                    LEER NOTA COMPLETA <span>&rarr;</span>
-                </a>
             </div>
-        </div>
+
+            <!-- Columna Derecha: Vista Previa-->
+            <div class="col-lg-7">
+                <div class="blog-featured-card bg-dark-card border border-secondary p-4 p-md-5 rounded">
+
+                        <div class="featured-img-wrapper mb-4 rounded overflow-hidden">
+                            <img src="{{asset('storage/postsimages')}}/{{$nota->portada}}" wire:click="incrementar()" alt="Preview Blog" class="w-100 object-fit-cover" style="height: 280px; cursor: pointer">
+                        </div>
+
+                        <span class="badge bg-orange text-black font-mono mb-3">DESTACADO</span>
+
+                        <h2 class="featured-title text-uppercase fw-black mb-3">
+                            {{ $nota->titulo }}
+                        </h2>
+
+                        <p class="featured-excerpt text-gray mb-4">
+                            {{ $nota->resumen}}
+                        </p>
+
+                        <a href="{{ route('post', $nota->slug) }}" class="btn-eleven-link d-inline-flex align-items-center gap-2 text-orange fw-bold text-decoration-none">
+                            LEER NOTA COMPLETA <span>&rarr;</span>
+                        </a>
+                </div>
+            </div>
+        @else
+            <div class="col-lg-12">
+                <article class="blog-list-item active p-3 text-center">
+                    <h4 class="blog-item-title m-0">¡POR EL MOMENTO NO HAY NOTAS DE {{ $filtro }}!</h4>
+                </article>
+            </div>
+        @endif
 
     </div>
-        {{-- Fin --}}
+    {{-- Fin Listado/preview--}}
 
-    </div>
+
+
+
+</div>
 </section>

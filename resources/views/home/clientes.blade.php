@@ -396,7 +396,7 @@
 
             <div class="col-12 col-md-7 order-1 order-md-1">
                 <div class="case-media-wrapper mb-4">
-                    <img src="images/liverpool-cliente-consentido.jpg" alt="Liverpool Cliente Consentido" class="case-media-content">
+                    {{-- <img src="images/liverpool-cliente-consentido.jpg" alt="Maruchan" class="case-media-content"> --}}
                 </div>
 
                 <div class="discover-action-wrap">

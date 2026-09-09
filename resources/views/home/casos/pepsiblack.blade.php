@@ -9,7 +9,7 @@
     ========================================================== -->
     <div class="case-hero-image-wrapper mb-5 px-3 px-md-4 position-relative">
 
-        <img src="{{ asset('images/casos/entertainmentbanner.png') }}"
+        <img src="{{ asset('images/casos/pepsi_black_banner.png') }}"
              alt="Entertainment Caso de Éxito"
              class="case-hero-img w-100">
 
@@ -92,15 +92,15 @@
                         font-size:clamp(1.5rem, 2.3vw, 2.35rem);
                         line-height:1.02;
                    ">
-                   Con <strong>Pepsi Black</strong>, el reto consistía 
-                   en fortalecer la conexión de la 
-                   marca con las nuevas 
-                   generaciones mediante una 
-                   estrategia capaz de integrarse 
-                   de forma natural en los espacios 
-                   donde viven sus principales 
-                   intereses: la música, el 
-                   entretenimiento y los eventos en 
+                   Con <strong>Pepsi Black</strong>, el reto consistía
+                   en fortalecer la conexión de la
+                   marca con las nuevas
+                   generaciones mediante una
+                   estrategia capaz de integrarse
+                   de forma natural en los espacios
+                   donde viven sus principales
+                   intereses: la música, el
+                   entretenimiento y los eventos en
                    vivo.
                 </p>
 
@@ -112,19 +112,19 @@
 
                 <!-- TEXTO NARANJA -->
                 <p class="case-text-long text-orange mb-4">
-                   Desarrollamos la estrategia creativa y de contenidos para 
-                   social media, complementada con producción en sitio durante 
-                   festivales y activaciones. El proyecto incluyó un video hero, 
-                   cápsulas para redes sociales, entrevistas con asistentes, 
-                   contenido lifestyle, fotografía y formatos verticales diseñados 
+                   Desarrollamos la estrategia creativa y de contenidos para
+                   social media, complementada con producción en sitio durante
+                   festivales y activaciones. El proyecto incluyó un video hero,
+                   cápsulas para redes sociales, entrevistas con asistentes,
+                   contenido lifestyle, fotografía y formatos verticales diseñados
                    para extender la presencia de la marca más allá del evento.
                 </p>
 
                 <!-- TEXTO BLANCO -->
                 <p class="case-text-long text-gray mb-0">
-                     Mediante contenido generado en tiempo real y formatos 
-                    nativos para redes sociales, ampliamos el alcance de cada 
-                    activación y trasladamos la energía de la experiencia a los 
+                    Mediante contenido generado en tiempo real y formatos
+                    nativos para redes sociales, ampliamos el alcance de cada
+                    activación y trasladamos la energía de la experiencia a los
                     canales digitales de Pepsi Black.
                 </p>
             </div>
@@ -190,8 +190,8 @@
                             font-size:clamp(1.2rem, 2vw, 1.7rem);
                             line-height:1.35;
                        ">
-                       Cada evento se convirtió en una oportunidad para generar contenido 
-                       relevante, mantener viva la conversación y fortalecer la presencia de la 
+                       Cada evento se convirtió en una oportunidad para generar contenido
+                       relevante, mantener viva la conversación y fortalecer la presencia de la
                        marca dentro de los espacios donde su audiencia ya estaba participando.
                     </p>
 
@@ -204,7 +204,7 @@
         <!-- 4. SECCIÓN DE VIDEO PRINCIPAL (TARJETA REDONDEADA) -->
         <div class="case-video-wrapper mt-5 mb-4">
             <video autoplay muted loop playsinline class="case-video-content">
-                <source src="{{ asset('images/casos/videos/PEPSI LEGACY (1).mp4') }}" type="video/mp4">
+                <source src="{{ asset('images/casos/videos/black.mp4') }}" type="video/mp4">
                 Tu navegador no soporta el reproductor de video.
             </video>
         </div>
@@ -225,7 +225,7 @@
                         class="case-card-img w-100 h-100"
                     >
                         <source
-                            src="{{ asset('images/casos/videos/Crash-versionFinal.mp4') }}"
+                            src="{{ asset('images/casos/videos/black1.mp4') }}"
                             type="video/mp4"
                         >
                         Tu navegador no soporta el reproductor de video.
@@ -248,7 +248,7 @@
                         class="case-card-img w-100 h-100"
                     >
                         <source
-                            src="{{ asset('images/casos/videos/Lata80s_Facebook.mp4') }}"
+                            src="{{ asset('images/casos/videos/black2.mp4') }}"
                             type="video/mp4"
                         >
                         Tu navegador no soporta el reproductor de video.
@@ -271,7 +271,7 @@
                         class="case-card-img w-100 h-100"
                     >
                         <source
-                            src="{{ asset('images/casos/videos/PP_Starwars_Final (1).mp4') }}"
+                            src="{{ asset('images/casos/videos/black3.mp4') }}"
                             type="video/mp4"
                         >
                         Tu navegador no soporta el reproductor de video.
@@ -282,8 +282,8 @@
 
         </div>
 
-    
-    
+
+
 </div>
 
 

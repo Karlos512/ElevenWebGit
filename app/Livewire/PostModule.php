@@ -35,7 +35,13 @@ class PostModule extends Component
         ->where('idioma', $this->locate)
         ->when($this->filtro, function($query) {
         $query->where($this->multiClause);
-    })->latest()->take(10)->get();
+        })->latest()->take(10)->get();
+
+        if ($this->recientes->isEmpty()) {
+            $this->recientes = [];
+        } else {
+            $this->recientes;
+        }
 
         $this->size = sizeof($this->recientes);
 

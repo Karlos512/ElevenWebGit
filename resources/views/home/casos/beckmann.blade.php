@@ -312,11 +312,97 @@
         </div>
 
 
-        <!--$_COOKIE
+        <!-- GALERÍA DE CONTENIDOS -->
+        <div class="container max-w-7xl mx-auto px-3 px-md-4">
 
-        SECCION DESTINADA A LOS 3 POSTEOS PENDIENTES
+            <div class="row g-2 g-md-3 my-4">
 
-        --->
+                <!-- IMAGEN 1 -->
+                <div class="col-12 col-md-4">
+                    <div class="case-gallery-item">
+                        <img
+                            src="{{ asset('images/casos/dr1.png') }}"
+                            alt="Dr. Beckmann"
+                            class="w-100 h-100"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- IMAGEN 2 -->
+                <div class="col-12 col-md-4">
+                    <div class="case-gallery-item">
+                        <img
+                            src="{{ asset('images/casos/dr2.png') }}"
+                            alt="Dr. Beckmann"
+                            class="w-100 h-100"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- IMAGEN 3 -->
+                <div class="col-12 col-md-4">
+                    <div class="case-gallery-item">
+                        <img
+                            src="{{ asset('images/casos/dr3.png') }}"
+                            alt="Dr. Beckmann"
+                            class="w-100 h-100"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- IMAGEN 4 -->
+                <div class="col-12 col-md-4">
+                    <div class="case-gallery-item">
+                        <img
+                            src="{{ asset('images/casos/dr4.png') }}"
+                            alt="Dr. Beckmann"
+                            class="w-100 h-100"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- IMAGEN 5 -->
+                <div class="col-12 col-md-4">
+                    <div class="case-gallery-item">
+                        <img
+                            src="{{ asset('images/casos/dr5.png') }}"
+                            alt="Dr. Beckmann"
+                            class="w-100 h-100"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+
+
+                <!-- IMAGEN 6 -->
+                <div class="col-12 col-md-4">
+                    <div class="case-gallery-item">
+                        <img
+                            src="{{ asset('images/casos/dr6.png') }}"
+                            alt="Dr. Beckmann"
+                            class="w-100 h-100"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
 
     </div>
 </div>
