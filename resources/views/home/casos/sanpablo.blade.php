@@ -4,72 +4,13 @@
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- =========================================================
-         HERO
-    ========================================================== -->
-    <div class="case-hero-image-wrapper mb-5 px-3 px-md-4 position-relative">
-
-        <img src="{{ asset('images/casos/sanpablobanner.png') }}"
-             alt="San Pablo Caso de Éxito"
-             class="case-hero-img w-100">
-
-        <!-- CONTENIDO SOBRE EL HERO -->
-        <div class="position-absolute"
-             style="
-                left: 9%;
-                bottom: 20%;
-                max-width: 1000px;
-             ">
-
-            <!-- TAG -->
-            <div class="mb-3">
-                <span class="tag-pill font-mono extra-small text-orange"
-                      style="
-                        background:#fff;
-                        color:#111;
-                        padding:7px 14px;
-                        border-radius:30px;
-                        border: none;
-                        display:inline-block;
-                      ">
-                      TAG_Social Media & Brand Content
-                    </span>
-            </div>
-
-            <!-- TÍTULO -->
-            <h1 class="case-detail-title text-uppercase fw-black mb-0"
-                style="
-                    color:#fff;
-                    font-size:clamp(3.5rem, 7vw, 6rem);
-                    line-height:.85;
-                ">
-                SAN PABLO NATURAL
-            </h1>
-
-            <!-- SUBTÍTULO -->
-            <h3 class="case-detail-subtitle fw-bold mb-2"
-                style="
-                    color:#fff;
-                    font-size:clamp(1.2rem, 2vw, 2rem);
-                ">
-                Estrategia de Social Media y Producción de Contenido
-            </h3>
-
-            <!-- TAGS -->
-            <div class="font-mono text-orange extra-small"
-                 style="
-                    background:#FF4A00;
-                    color:#fff !important;
-                    display:inline-block;
-                    padding:7px 14px;
-                    border-radius:30px;
-                 ">
-                 Brand Strategy · Social Media · Content Creation · Art Direction
-            </div>
-
-        </div>
-
-    </div>
+    @include('home.casos.banner', [
+        'img'      =>  asset('images/casos/sanpablobanner.png'),
+        'tag'      => 'TAG_Social Media & Brand Content',
+        'client'   => 'SAN PABLO NATURAL',
+        'title'    => 'Estrategia de Social Media y Producción de Contenido',
+        'category' => 'Brand Strategy · Social Media · Content Creation · Art Direction'
+    ])
 
 
     <!-- =========================================================

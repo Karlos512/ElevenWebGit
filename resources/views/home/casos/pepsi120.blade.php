@@ -4,75 +4,13 @@
 
 <div class="case-detail-page bg-black text-white pb-5 mt-c5">
 
-    <!-- =========================================================
-         HERO
-    ========================================================== -->
-    <div class="case-hero-image-wrapper mb-5 px-3 px-md-4 position-relative">
-
-        <img src="{{ asset('images/casos/pepsilegacybanner.png') }}"
-             alt="Pepsi Legacy Casos de Éxito"
-             class="case-hero-img w-100">
-
-
-
-        <!-- CONTENIDO SOBRE EL HERO -->
-        <div class="position-absolute"
-             style="
-                left: 9%;
-                bottom: 20%;
-                max-width: 600px;
-             ">
-
-            <!-- TAG -->
-            <div class="mb-3">
-                <span class="tag-pill font-mono extra-small text-orange"
-                      style="
-                        background:#fff;
-                        color:#fff;
-                        padding:7px 14px;
-                        border-radius:30px;
-                        border: none;
-                        display:inline-block;
-                      ">
-                    TAG_ Brand Strategy & Creative Platforms
-                </span>
-            </div>
-
-            <!-- TÍTULO -->
-            <h1 class="case-detail-title text-uppercase fw-black mb-0"
-                style="
-                    color:#fff;
-                    font-size:clamp(3.5rem, 7vw, 6rem);
-                    line-height:.85;
-                ">
-                PEPSI
-            </h1>
-
-            <!-- SUBTÍTULO -->
-            <h3 class="case-detail-subtitle fw-bold mb-2"
-                style="
-                    color:#fff;
-                    font-size:clamp(1.2rem, 2vw, 2rem);
-                ">
-                Pepsi Legacy - 120 Años
-            </h3>
-
-            <!-- TAGS -->
-            <div class="font-mono text-orange extra-small"
-                 style="
-                    background:#FF4A00;
-                    color:#fff !important;
-                    display:inline-block;
-                    padding:7px 14px;
-                    border-radius:30px;
-                 ">
-                Creative Campaign · Storytelling · Motion Design · Content Production
-            </div>
-
-        </div>
-
-    </div>
-
+    @include('home.casos.banner', [
+        'img'      =>  asset('images/casos/pepsilegacybanner.png'),
+        'tag'      => 'TAG_ Brand Strategy & Creative Platforms',
+        'client'   => 'PEPSI',
+        'title'    => 'Pepsi Legacy - 120 Años',
+        'category' => 'Creative Campaign · Storytelling · Motion Design · Content Production'
+    ])
 
     <!-- =========================================================
          CONTENIDO PRINCIPAL
@@ -145,11 +83,8 @@
 
             <!-- RESULTADO 1 -->
             <div class="col-12 col-md-4">
-                <div class="h-100 rounded-5 p-4 p-md-5"
-                    style="
-                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
-                        min-height:390px;
-                    ">
+                <div class="card-metrica h-100 rounded-5 p-4 p-md-5"
+                    style="background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);">
 
                     <h3 class="fw-bold mb-3"
                         style="
@@ -177,11 +112,8 @@
 
             <!-- RESULTADO 2 -->
             <div class="col-12 col-md-4">
-                <div class="h-100 rounded-5 p-4 p-md-5"
-                    style="
-                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
-                        min-height:390px;
-                    ">
+                <div class="card-metrica h-100 rounded-5 p-4 p-md-5"
+                    style="background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);">
 
                     <h3 class="fw-bold mb-3"
                         style="
@@ -207,11 +139,8 @@
 
             <!-- RESULTADO 3 -->
             <div class="col-12 col-md-4">
-                <div class="h-100 rounded-5 p-4 p-md-5"
-                    style="
-                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
-                        min-height:390px;
-                    ">
+                <div class="card-metrica h-100 rounded-5 p-4 p-md-5"
+                    style="background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);">
 
                     <h3 class="fw-bold mb-3"
                         style="
@@ -241,11 +170,8 @@
 
             <!-- RESULTADO 4 -->
             <div class="col-12 col-md-4">
-                <div class="h-100 rounded-5 p-4 p-md-5"
-                    style="
-                        background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);
-                        min-height:390px;
-                    ">
+                <div class="card-metrica h-100 rounded-5 p-4 p-md-5"
+                    style="background:linear-gradient(135deg, #FF4A00 0%, #FF5151 100%);">
 
                     <h3 class="fw-bold mb-3"
                         style="
@@ -274,47 +200,47 @@
 
             <!-- RESULTADO 5 / CONCLUSIÓN -->
             <div class="col-12 col-md-8">
-                <div class="h-100 rounded-5 p-4 p-md-5"
-                    style="
-                        background:#242424;
-                        min-height:390px;
-                    ">
 
-                    <!-- BOTÓN / ETIQUETA -->
+                <div class="rounded-5 p-4 p-md-5"
+                     style="
+                        background:#242424;
+                     ">
+
+                    <!-- ENCABEZADO RESULTADOS -->
                     <div class="mb-4"
-                        style="
+                         style="
                             background:#fff;
                             color:#111;
                             border-radius:50px;
                             width:fit-content;
-                            min-width:395px;
-                            padding:8px 10px 8px 45px;
+                            min-width:305px;
+                            padding:8px 10px 8px 35px;
                             display:flex;
                             align-items:center;
                             justify-content:space-between;
                             gap:30px;
-                        ">
+                         ">
 
                         <span class="font-mono"
-                            style="
+                              style="
                                 font-size:1rem;
                                 letter-spacing:3px;
-                            ">
+                              ">
                             RESULTADOS
                         </span>
 
                         <span style="
-                            width:48px;
-                            height:48px;
+                            width:42px;
+                            height:42px;
                             border-radius:50%;
                             background:#000;
                             display:flex;
                             align-items:center;
                             justify-content:center;
                             color:#FF4A00;
-                            font-size:28px;
+                            font-size:25px;
                             line-height:1;
-                        ">
+                         ">
                             &#x2198;&#xFE0E;
                         </span>
 

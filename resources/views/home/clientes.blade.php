@@ -47,7 +47,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-5 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2024</span>
@@ -67,7 +67,7 @@
                 </p>
             </div>
 
-            <div class="col-12 col-md-7 order-1 order-md-2">
+            <div class="col-12 col-md-6 order-1 order-md-2">
                 <div class="case-media-wrapper mb-4">
                     <video autoplay muted loop playsinline preload="none"
                     poster="{{ asset('images/casos/logos/load.gif') }}" class="lazy-video case-media-content">
@@ -99,7 +99,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-7 order-1 order-md-1">
+            <div class="col-12 col-md-6 order-1 order-md-1">
                 <div class="case-media-wrapper mb-4">
                     <img src="{{ asset('images/casos/catalogo/liver.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
                 </div>
@@ -119,7 +119,7 @@
                 </div>
             </div>
 
-            <div class="col-12 col-md-5 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2024</span>
@@ -146,7 +146,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-5 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2024</span>
@@ -166,7 +166,7 @@
                 </p>
             </div>
 
-            <div class="col-12 col-md-7 order-1 order-md-2">
+            <div class="col-12 col-md-6 order-1 order-md-2">
                 <div class="case-media-wrapper mb-4">
                     <video autoplay muted loop playsinline preload="none"
                     poster="{{ asset('images/casos/logos/load.gif') }}" class="lazy-video case-media-content">
@@ -198,7 +198,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-7 order-1 order-md-1">
+            <div class="col-12 col-md-6 order-1 order-md-1">
                 <div class="case-media-wrapper mb-4">
                     <img src="{{ asset('images/casos/catalogo/drbeck.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
                 </div>
@@ -218,7 +218,7 @@
                 </div>
             </div>
 
-            <div class="col-12 col-md-5 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2025</span>
@@ -245,7 +245,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-5 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2025
@@ -266,11 +266,9 @@
                 </p>
             </div>
 
-            <div class="col-12 col-md-7 order-1 order-md-2">
+            <div class="col-12 col-md-6 order-1 order-md-2">
                 <div class="case-media-wrapper mb-4">
-                    <div class="case-media-wrapper mb-4">
                         <img src="{{ asset('images/casos/catalogo/ricitosoro.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
-                    </div>
                 </div>
 
                 <div class="discover-action-wrap">
@@ -296,7 +294,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-7 order-1 order-md-1">
+            <div class="col-12 col-md-6 order-1 order-md-1">
                 <div class="case-media-wrapper mb-4">
                     <img src="{{ asset('images/casos/catalogo/natural.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
                 </div>
@@ -316,7 +314,7 @@
                 </div>
             </div>
 
-            <div class="col-12 col-md-5 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2024</span>
@@ -343,7 +341,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-5 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2025
@@ -364,11 +362,9 @@
                 </p>
             </div>
 
-            <div class="col-12 col-md-7 order-1 order-md-2">
+            <div class="col-12 col-md-6 order-1 order-md-2">
                 <div class="case-media-wrapper mb-4">
-                    <div class="case-media-wrapper mb-4">
                         <img src="{{ asset('images/casos/catalogo/accesosalud.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
-                    </div>
                 </div>
 
                 <div class="discover-action-wrap">
@@ -394,7 +390,7 @@
         {{-- ----------------------------------------------------------------------------------------------------- --}}
         <div class="row align-items-center mb-5 pb-5">
 
-            <div class="col-12 col-md-7 order-1 order-md-1">
+            <div class="col-12 col-md-6 order-1 order-md-1">
                 <div class="case-media-wrapper mb-4">
                     {{-- <img src="images/liverpool-cliente-consentido.jpg" alt="Maruchan" class="case-media-content"> --}}
                 </div>
@@ -414,7 +410,7 @@
                 </div>
             </div>
 
-            <div class="col-12 col-md-5 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
+            <div class="col-12 col-md-6 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
                 <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                     <span class="text-white">AÑO</span>
                     <span class="text-orange">2024</span>
@@ -441,7 +437,7 @@
                 {{-- ----------------------------------------------------------------------------------------------------- --}}
                 <div class="row align-items-center mb-5 pb-5">
 
-                    <div class="col-12 col-md-5 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
+                    <div class="col-12 col-md-6 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
                         <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                             <span class="text-white">AÑO</span>
                             <span class="text-orange">2025
@@ -462,7 +458,7 @@
                         </p>
                     </div>
 
-                    <div class="col-12 col-md-7 order-1 order-md-2">
+                    <div class="col-12 col-md-6 order-1 order-md-2">
                         <div class="case-media-wrapper mb-4">
                             <video autoplay muted loop playsinline class="case-media-content">
                                 <source src="videos/ekco-90-anos.mp4" type="video/mp4">
@@ -493,7 +489,7 @@
                 {{-- ----------------------------------------------------------------------------------------------------- --}}
                 <div class="row align-items-center mb-5 pb-5">
 
-                    <div class="col-12 col-md-7 order-1 order-md-1">
+                    <div class="col-12 col-md-6 order-1 order-md-1">
                         <div class="case-media-wrapper mb-4">
                             <img src="{{ asset('images/casos/catalogo/disn.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
                         </div>
@@ -513,7 +509,7 @@
                         </div>
                     </div>
 
-                    <div class="col-12 col-md-5 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
+                    <div class="col-12 col-md-6 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
                         <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                             <span class="text-white">AÑO</span>
                             <span class="text-orange">2024</span>
@@ -541,7 +537,7 @@
                 {{-- ----------------------------------------------------------------------------------------------------- --}}
                 <div class="row align-items-center mb-5 pb-5">
 
-                    <div class="col-12 col-md-5 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
+                    <div class="col-12 col-md-6 order-2 order-md-1 pe-md-5 mt-4 mt-md-0">
                         <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                             <span class="text-white">AÑO</span>
                             <span class="text-orange">2025
@@ -562,23 +558,9 @@
                         </p>
                     </div>
 
-                    <div class="col-12 col-md-7 order-1 order-md-2">
+                    <div class="col-12 col-md-6 order-1 order-md-2">
                         <div class="case-media-wrapper mb-4">
-                            <div class="case-media-wrapper mb-4">
-                                <video autoplay muted loop playsinline class="case-media-content">
-                                    <source src="videos/ekco-90-anos.mp4" type="video/mp4">
-                                    Tu navegador no soporta videos.
-                                </video>
-                            </div>
-                            {{-- <div class="case-media-wrapper mb-4">
-                                <img src="{{ asset('images/casos/catalogo/liver.png') }}" alt="Liverpool Cliente Consentido" class="case-media-content">
-                            </div> --}}
-
-                            {{-- <video autoplay muted loop playsinline class="case-media-content">
-                                <source src="{{ asset('images/casos/videos/legacy.mp4') }}" type="video/mp4">
-                                Tu navegador no soporta videos.
-                            </video> --}}
-
+                            <img src="{{ asset('images/casos/catalogo/cinema.png') }}" alt="Entertainment" class="case-media-content">
                         </div>
 
                         <div class="discover-action-wrap">
@@ -604,7 +586,7 @@
                 {{-- ----------------------------------------------------------------------------------------------------- --}}
                 <div class="row align-items-center mb-5 pb-5">
 
-                    <div class="col-12 col-md-7 order-1 order-md-1">
+                    <div class="col-12 col-md-6 order-1 order-md-1">
                         <video autoplay muted loop playsinline preload="none"
                         poster="{{ asset('images/casos/logos/load.gif') }}" class="lazy-video case-media-content">
                             <source src="{{ asset('images/casos/videos/black.mp4') }}" type="video/mp4">
@@ -626,7 +608,7 @@
                         </div>
                     </div>
 
-                    <div class="col-12 col-md-5 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
+                    <div class="col-12 col-md-6 order-2 order-md-2 ps-md-5 mt-4 mt-md-0">
                         <div class="case-meta font-mono text-uppercase mb-3 extra-small">
                             <span class="text-white">AÑO</span>
                             <span class="text-orange">2024</span>

@@ -3,7 +3,7 @@
 }
 
 .mt-c5 {
-    margin-top: 1.5rem;
+    margin-top: 1.7rem;
 }
 
 @media (min-width: 992px) {
@@ -1463,7 +1463,7 @@
 /* AJUSTES RESPONSIVOS */
 @media (max-width: 767.98px) {
     .case-hero-image-wrapper {
-        aspect-ratio: 16 / 9;
+        aspect-ratio: 8.9 / 9;
     }
     .case-video-wrapper {
         border-radius: 18px; /* Menos curvatura en celulares */
@@ -1525,3 +1525,73 @@
 }
 
 /* --------------------------------------------------------- */
+
+.card-metrica {
+    min-height: auto;
+}
+
+@media (min-width: 768px) {
+    .card-metrica {
+        min-height: 390px;
+    }
+}
+
+/* ----------------------------------------------------------- */
+/* Contenedor del Marquee */
+.marquee-wrapper {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 10%,
+        black 90%,
+        transparent
+    );
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 10%,
+        black 90%,
+        transparent
+    );
+}
+
+.marquee-content {
+    display: flex;
+    gap: 3rem;
+    width: max-content;
+    animation: marquee-scroll 35s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-content {
+    animation-play-state: paused; /* Se pausa al pasar el cursor */
+}
+
+@keyframes marquee-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Estilo Monocromático de Logos */
+.footer-partner-img {
+    height: 30px;
+    width: auto;
+    max-width: 90px;
+    object-fit: contain;
+    opacity: 0.55;
+    filter: brightness(0) invert(1);
+    transition: opacity 0.3s ease;
+
+    /* filter: grayscale(100%) opacity(0.85);
+    transition: filter 0.35s ease, transform 0.35s ease; */
+}
+
+.footer-partner-img:hover {
+    opacity: 1;
+}
